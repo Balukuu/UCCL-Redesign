@@ -1,4 +1,5 @@
 import { $, h } from './util.js';
+import { url } from './config.js';
 import { track } from './analytics.js';
 
 // Homepage finder: choose a crop, a problem, or both → /products/?crop=…&target=…
@@ -67,6 +68,6 @@ if (form && crop && problem && data.length) {
     if (crop.value) params.set('crop', crop.value);
     if (problem.value) params.set('target', problem.value);
     const qs = params.toString();
-    location.href = qs ? `/products/?${qs}` : '/products/';
+    location.href = url(qs ? `/products/?${qs}` : '/products/');
   });
 }

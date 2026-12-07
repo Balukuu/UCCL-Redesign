@@ -18,6 +18,7 @@ if (errors.length) {
 }
 const ctx = C.makeCtx(data);
 const { site, tax, products, bySlug } = ctx;
+const BASE_PATH = (process.env.BASE_PATH || '').replace(/\/$/, '');
 const BASE = (process.env.SITE_URL || site.url).replace(/\/$/, '');
 const TODAY = new Date().toISOString().slice(0, 10);
 const cfg = { ...site.config, ...(process.env.FORM_ENDPOINT ? { FORM_ENDPOINT: process.env.FORM_ENDPOINT } : {}) };
@@ -391,12 +392,13 @@ const runtimeConfig = (page) =>
     phone: { display: site.phones.primary.display, e164: tel },
     whatsapp: site.whatsapp.e164,
     formRoutes: site.form_routes,
-    searchIndex: `/assets/data/${idxName}`,
-    synonyms: `/assets/data/${synName}`,
+    basePath: BASE_PATH,
+    searchIndex: `${BASE_PATH}/assets/data/${idxName}`,
+    synonyms: `${BASE_PATH}/assets/data/${synName}`,
     assets: {
-      leafletJs: '/assets/vendor/leaflet/leaflet.js',
-      leafletCss: '/assets/vendor/leaflet/leaflet.css',
-      leafletImages: '/assets/vendor/leaflet/images/',
+      leafletJs: `${BASE_PATH}/assets/vendor/leaflet/leaflet.js`,
+      leafletCss: `${BASE_PATH}/assets/vendor/leaflet/leaflet.css`,
+      leafletImages: `${BASE_PATH}/assets/vendor/leaflet/images/`,
     },
   }).replace(/</g, '\\u003c');
 
@@ -718,11 +720,20 @@ if (broken.length) {
   process.exit(1);
 }
 
+const prefixHtml = (htmlStr) => {
+  if (!BASE_PATH) return htmlStr;
+  return htmlStr
+    .replace(/\b(href|src|action)="\/(?!\/)/g, `$1="${BASE_PATH}/`)
+    .replace(/\bsrcset="([^"]+)"/g, (_, v) => `srcset="${v.replace(/(^|,\s*)\/(?!\/)/g, `$1${BASE_PATH}/`)}"`);
+};
+
 for (const [path, { html: h }] of outputs)
   write(
     path === '/' ? 'index.html' : path.endsWith('.html') ? path.slice(1) : `${path.slice(1)}index.html`,
-    '<!DOCTYPE html>' + h.replace(/^<!DOCTYPE html>/i, ''),
+    '<!DOCTYPE html>' + prefixHtml(h.replace(/^<!DOCTYPE html>/i, '')),
   );
+
+if (BASE_PATH) write('.nojekyll', '');
 
 /* ---- sitemap, robots, manifest, service worker, .htaccess */
 const indexable = [...outputs].filter(([, v]) => !v.meta.noindex && v.meta.path !== '/404.html');
@@ -739,15 +750,15 @@ write(
       short_name: 'UCCL',
       description: 'Find, check and order crop-care products from Uganda Crop Care.',
       lang: 'en-UG',
-      start_url: '/?source=pwa',
-      scope: '/',
+      start_url: `${BASE_PATH}/?source=pwa`,
+      scope: `${BASE_PATH}/`,
       display: 'standalone',
       background_color: '#ffffff',
       theme_color: '#0d3a21',
       icons: [
-        { src: '/assets/img/brand/icon-192.png', sizes: '192x192', type: 'image/png' },
-        { src: '/assets/img/brand/icon-512.png', sizes: '512x512', type: 'image/png' },
-        { src: '/assets/img/brand/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+        { src: `${BASE_PATH}/assets/img/brand/icon-192.png`, sizes: '192x192', type: 'image/png' },
+        { src: `${BASE_PATH}/assets/img/brand/icon-512.png`, sizes: '512x512', type: 'image/png' },
+        { src: `${BASE_PATH}/assets/img/brand/icon-maskable-512.png`, sizes: '512x512', type: 'image/png', purpose: 'maskable' },
       ],
     },
     null,
@@ -755,12 +766,12 @@ write(
   ),
 );
 const shell = [
-  '/',
-  '/offline.html',
-  asset.css,
-  ...[...staticClosure('main.js')].map((m) => `/assets/js/${jsOut.get(m)}`),
-  '/assets/img/brand/uccl-emblem.webp',
-  '/assets/img/brand/uccl-emblem.png',
+  `${BASE_PATH}/`,
+  `${BASE_PATH}/offline.html`,
+  `${BASE_PATH}${asset.css}`,
+  ...[...staticClosure('main.js')].map((m) => `${BASE_PATH}/assets/js/${jsOut.get(m)}`),
+  `${BASE_PATH}/assets/img/brand/uccl-emblem.webp`,
+  `${BASE_PATH}/assets/img/brand/uccl-emblem.png`,
 ];
 const version = hash(shell.join() + idxName + [...outputs.values()].map((v) => v.html.length).join());
 write(

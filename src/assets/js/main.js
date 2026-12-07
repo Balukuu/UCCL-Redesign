@@ -4,6 +4,7 @@ import { initHeader } from './header.js';
 import { initOrder } from './order.js';
 import { initSearch } from './search.js';
 import { initHeroSlider, initReveal } from './reveal.js';
+import { url } from './config.js';
 import { announce } from './util.js';
 import { S } from './strings.js';
 
@@ -35,5 +36,5 @@ addEventListener('offline', () => announce(S.offline));
 
 // Offline support (installable PWA, FR-19)
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
-  addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}), { once: true });
+  addEventListener('load', () => navigator.serviceWorker.register(url('/sw.js')).catch(() => {}), { once: true });
 }

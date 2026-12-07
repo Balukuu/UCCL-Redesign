@@ -10,6 +10,8 @@ export function config() {
     cfg.FORM_ENDPOINT = cfg.FORM_ENDPOINT || '';
     cfg.PAYMENTS_ENABLED = !!cfg.PAYMENTS_ENABLED;
     cfg.SHOW_PRICES = !!cfg.SHOW_PRICES;
+    cfg.basePath = cfg.basePath || '';
   }
   return cfg;
 }
+export const url = (p) => (config().basePath || '') + p;

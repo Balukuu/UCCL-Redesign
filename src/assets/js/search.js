@@ -1,6 +1,6 @@
 import { $, $$, h, debounce, fetchJSON, announce, fmt } from './util.js';
 import { prepare, search } from './search-core.js';
-import { config } from './config.js';
+import { config, url } from './config.js';
 import { track } from './analytics.js';
 import { S } from './strings.js';
 
@@ -57,7 +57,7 @@ export function initSearch() {
                     class: 'search__opt',
                     role: 'option',
                     id: `${form.id || 'sf'}-o${n}`,
-                    href: `/products/${r.rec.s}/`,
+                    href: url(`/products/${r.rec.s}/`),
                     'aria-selected': 'false',
                   },
                   h('span', { class: 'search__opt-name', text: r.rec.n }),
@@ -71,7 +71,7 @@ export function initSearch() {
           : [h('li', { class: 'search__empty', text: fmt(S.searchNone, { q }) })]),
       );
       all.textContent = fmt(S.searchAll, { q });
-      all.href = `/products/?q=${encodeURIComponent(q)}`;
+      all.href = url(`/products/?q=${encodeURIComponent(q)}`);
       all.hidden = !items.length;
       panel.hidden = false;
       input.setAttribute('aria-expanded', 'true');
