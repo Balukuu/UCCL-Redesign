@@ -4,6 +4,8 @@ const SHELL = "__SHELL__";
 const ASSETS = `uccl-assets-${VERSION}`;
 const PAGES = 'uccl-pages';
 const MAX_PAGES = 30;
+// '' at a domain root, '/UCCL-Redesign' on a GitHub Pages project site (the worker's scope is the base path)
+const BASE = new URL(self.registration.scope).pathname.replace(/\/$/, '');
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(ASSETS).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
@@ -31,12 +33,12 @@ self.addEventListener('fetch', (e) => {
         if (res.ok) { const c = await caches.open(PAGES); await c.put(req, res.clone()); trim(c); }
         return res;
       } catch {
-        return (await caches.match(req)) || (await caches.match('/offline.html'));
+        return (await caches.match(req)) || (await caches.match(`${BASE}/offline.html`));
       }
     })());
     return;
   }
-  if (url.pathname.startsWith('/assets/')) {
+  if (url.pathname.startsWith(`${BASE}/assets/`)) {
     // fingerprinted files never change, so cache-first is safe; images and PDFs use stale-while-revalidate
     e.respondWith((async () => {
       const hit = await caches.match(req);

@@ -31,8 +31,10 @@ jobs:
 
       - name: Build for GitHub Pages subpath
         run: |
+          # GitHub Pages hostnames are lowercase; keep og:url / og:image / canonical identical to the shared link
+          OWNER="$(echo '${{ github.repository_owner }}' | tr '[:upper:]' '[:lower:]')"
           BASE_PATH="/${{ github.event.repository.name }}" \
-          SITE_URL="https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}" \
+          SITE_URL="https://${OWNER}.github.io/${{ github.event.repository.name }}" \
           npm run build
 
       - name: Configure Pages
