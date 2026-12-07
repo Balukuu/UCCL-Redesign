@@ -1,4 +1,5 @@
 import { $, $$, h, icon, store, announce, fmt } from './util.js';
+import { url } from './config.js';
 import { createSheet } from './sheet.js';
 import { track } from './analytics.js';
 import { S } from './strings.js';
@@ -108,7 +109,7 @@ function renderDrawer() {
         icon('i-bag'),
         h('strong', { text: S.orderEmptyTitle }),
         h('p', { text: S.orderEmptyBody }),
-        h('a', { class: 'btn', href: '/products/', text: S.orderBrowse }),
+        h('a', { class: 'btn', href: url('/products/'), text: S.orderBrowse }),
       ),
     );
     foot.hidden = true;
@@ -123,7 +124,7 @@ function renderDrawer() {
         h(
           'div',
           {},
-          h('a', { class: 'order-line__name', href: `/products/${i.slug}/`, text: i.name }),
+          h('a', { class: 'order-line__name', href: url(`/products/${i.slug}/`), text: i.name }),
           i.cat && h('span', { class: 'order-line__cat', text: i.cat }),
         ),
         h('button', {
@@ -184,7 +185,7 @@ export function initOrder() {
       const q = addBtn.closest('[data-product-actions]');
       const qty = q ? clampQty($('[data-qty-input="__new"]', q)?.value) : 1;
       add(slug, addBtn.dataset.name, qty, addBtn.dataset.cat || '');
-      toast(fmt(S.addedToast, { name: addBtn.dataset.name }), { href: '/order/', label: S.viewList });
+      toast(fmt(S.addedToast, { name: addBtn.dataset.name }), { href: url('/order/'), label: S.viewList });
       announce(fmt(S.addedToast, { name: addBtn.dataset.name }));
       const label = addBtn.textContent;
       if (!addBtn.dataset.label) addBtn.dataset.label = label;

@@ -1,4 +1,5 @@
 import { $, h } from './util.js';
+import { url } from './config.js';
 import { list, stepper } from './order.js';
 import { validateForm, showErrors, collect, sendPayload, failureNode, successNode } from './forms.js';
 import { waLink, orderMessage } from './whatsapp.js';
@@ -35,7 +36,7 @@ if (root) {
           h(
             'div',
             {},
-            h('a', { class: 'order-line__name', href: `/products/${i.slug}/`, text: i.name }),
+            h('a', { class: 'order-line__name', href: url(`/products/${i.slug}/`), text: i.name }),
             i.cat && h('span', { class: 'order-line__cat', text: i.cat }),
           ),
           h('button', {
@@ -81,7 +82,7 @@ if (root) {
         'div',
         { class: 'cluster mt-4' },
         h('button', { class: 'btn btn--outline btn--sm', type: 'button', 'data-clear-order': '', text: S.orderClear }),
-        h('a', { class: 'btn btn--ghost btn--sm', href: '/products/', text: S.orderBrowse }),
+        h('a', { class: 'btn btn--ghost btn--sm', href: url('/products/'), text: S.orderBrowse }),
       ),
     );
     form.hidden = true;
