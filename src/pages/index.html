@@ -1,0 +1,259 @@
+<!--meta {"path":"/","title":"Crop Protection & Farm Inputs in Uganda | Uganda Crop Care","description":"Find fungicides, herbicides, insecticides, fertilisers and seed. Search by crop or problem, check the label and order from Uganda Crop Care in Kampala.","critical":true,"bodyClass":"page--home","og":"og-default"} -->
+<section class="hero-wrap" aria-labelledby="hero-h">
+<div class="container">
+<div class="hero on-dark" data-hero-slider>
+<div class="hero__slides" aria-hidden="true">
+<img class="hero__bg is-active" src="/assets/img/home/hero-field-lg.webp" srcset="/assets/img/home/hero-field-sm.webp 960w, /assets/img/home/hero-field-lg.webp 1920w" sizes="(max-width: 767px) 100vw, 1200px" width="1920" height="1080" alt="" fetchpriority="high" decoding="async">
+<img class="hero__bg" src="/assets/img/home/hero-slide-2.webp" width="1920" height="1080" alt="" loading="lazy" fetchpriority="low" decoding="async">
+<img class="hero__bg" src="/assets/img/home/hero-slide-3.webp" width="1920" height="1080" alt="" loading="lazy" fetchpriority="low" decoding="async">
+</div>
+<div class="hero__controls js-only">
+<div class="hero__dots" role="tablist" aria-label="Choose hero scene">
+<button class="hero__dot is-active" type="button" role="tab" aria-selected="true" aria-label="Scene 1: Ugandan crop field" data-hero-dot="0"></button>
+<button class="hero__dot" type="button" role="tab" aria-selected="false" aria-label="Scene 2: Precision crop spraying" data-hero-dot="1"></button>
+<button class="hero__dot" type="button" role="tab" aria-selected="false" aria-label="Scene 3: Field agronomy support" data-hero-dot="2"></button>
+</div>
+<button class="hero__pause" type="button" data-hero-pause aria-label="Pause hero slideshow"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pause"/></svg></button>
+</div>
+<div class="hero__inner">
+<div class="hero__copy">
+<h1 id="hero-h">Genuine Crop Protection for Ugandan Farms.</h1>
+<p class="hero__lead">Authorised distributor for 8 global agro-input brands. Registered fungicides, herbicides, insecticides, foliar nutrition and hybrid seed backed by countrywide agronomy.</p>
+<div class="hero__actions">
+<a class="btn btn--lime" href="/products/"><span>Explore Products</span><span class="btn__circle" aria-hidden="true"><svg class="icon"><use href="#i-arrow-right"/></svg></span></a>
+<a class="btn btn--glass" href="#finder">Find by Crop</a>
+</div>
+</div>
+<div class="hero__bento">
+<a class="hero-stat" href="/products/">
+<div class="hero-stat__top">
+<span class="hero-stat__pill">Registered Inputs</span>
+<span class="hero-stat__arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"/></svg></span>
+</div>
+<span class="hero-stat__num">{{x.product_label}}</span>
+<span class="hero-stat__desc">Authorised fungicides, herbicides, insecticides, foliar nutrition and hybrid seed across Uganda.</span>
+</a>
+<a class="hero-photo" href="/services/" aria-label="Explore UCCL agronomy and farm visit services">
+<img src="/assets/img/home/hero-inset.webp" width="960" height="720" alt="Farmer inspecting thriving green foliage in a Ugandan field" decoding="async">
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="finder-dock" id="finder" aria-labelledby="finder-h">
+<div class="container">
+<form class="finder" action="/products/" method="get" data-finder>
+<div class="finder__head">
+<div>
+<h2 id="finder-h">Find the right product for your field</h2>
+<p class="finder__status" data-finder-status aria-live="polite">Pick a crop, a problem, or both to filter our catalogue.</p>
+</div>
+<a class="link-arrow" href="/crops/">Browse all 12 crops</a>
+</div>
+<div class="finder__row">
+<div class="field"><label class="field__label" for="finder-crop">1. Crop</label><select class="select finder__select" id="finder-crop" name="crop"><option value="">All crops</option>{{{html.finder_crop_options}}}</select></div>
+<div class="field"><label class="field__label" for="finder-problem">2. Pest, disease or weed</label><select class="select finder__select" id="finder-problem" name="target"><option value="">Any pest, disease or weed</option>{{{html.finder_problem_options}}}</select></div>
+<button class="btn btn--lime finder__submit" type="submit"><span data-finder-label>Find Products</span><span class="btn__circle" aria-hidden="true"><svg class="icon"><use href="#i-arrow-right"/></svg></span></button>
+</div>
+<p class="muted nojs-only">Pick a problem from the list, or <a href="/crops/">browse by crop</a>.</p>
+<div class="finder__chips" role="group" aria-label="Popular crops">
+<span class="finder__chips-label">Quick crop guides:</span>
+{{{html.crop_chips}}}
+</div>
+</form>
+<script type="application/json" id="finder-data">{{{html.finder_json}}}</script>
+</div>
+</section>
+
+<section class="section" aria-labelledby="mission-h">
+<div class="container">
+<div class="mission">
+<div class="mission__collage">
+<img class="mission__main" src="/assets/img/home/mission-main.webp" width="720" height="540" alt="Farmer hands holding freshly harvested green crops in a sunlit plot" loading="lazy" decoding="async">
+<img class="mission__inset" src="/assets/img/home/mission-inset.webp" width="420" height="315" alt="Ugandan farmer carrying a basket of fresh vegetables across a field" loading="lazy" decoding="async">
+</div>
+<div class="mission__copy">
+<h2 id="mission-h">Powering Farms Across Uganda</h2>
+<p>At the heart of Uganda Crop Care Limited is a simple, proven mission: supplying genuine, registered crop protection, high-yield hybrid seeds, and practical field agronomy from {{x.partner_count}} global partner brands so every harvest is stronger.</p>
+<a class="btn btn--lime" href="/about/"><span>Learn More</span><span class="btn__circle" aria-hidden="true"><svg class="icon"><use href="#i-arrow-right"/></svg></span></a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section section--alt" aria-labelledby="how-h">
+<div class="container">
+<div class="section__head section__head--center">
+<h2 id="how-h">How to Order Genuine Inputs</h2>
+<p>From a problem in your field to sealed products in your hands.</p>
+</div>
+<ol class="process-grid" role="list">
+<li class="process-card">
+<span class="process-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-search"/></svg></span>
+<span class="process-card__title">Find Your Solution</span>
+<p>Search by crop, pest, disease, or active ingredient to shortlist registered products.</p>
+</li>
+<li class="process-card process-card--featured">
+<span class="process-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-shield"/></svg></span>
+<span class="process-card__title">Check Label &amp; Safety</span>
+<p>Review application rates, pre-harvest intervals, and safety sheets before you buy.</p>
+</li>
+<li class="process-card">
+<span class="process-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-bag"/></svg></span>
+<span class="process-card__title">Order &amp; Confirm</span>
+<p>Add packs to your order list and send directly on WhatsApp or as a quote request.</p>
+</li>
+<li class="process-card">
+<span class="process-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-truck"/></svg></span>
+<span class="process-card__title">Collect with Confidence</span>
+<p>Pick up in Kampala or from an authorised dealer, backed by our field agronomists.</p>
+</li>
+</ol>
+</div>
+</section>
+
+<section class="section" aria-labelledby="solutions-h">
+<div class="container">
+<div class="bento-solutions">
+<div class="bento-intro">
+<h2 id="solutions-h">Protection, Hybrid Seed &amp; Field Agronomy</h2>
+<p>Registered crop protection, targeted plant nutrition, and hands-on agronomy visits designed for higher yields and safer harvests across Uganda.</p>
+<a class="btn btn--lime" href="/products/"><span>View All Products</span><span class="btn__circle" aria-hidden="true"><svg class="icon"><use href="#i-arrow-right"/></svg></span></a>
+</div>
+<a class="bento-card" href="/products/fungicides/">
+<div class="bento-card__head">
+<div>
+<h3>Crop Protection</h3>
+<p>Trusted fungicides, herbicides, and insecticides to defend coffee, maize, potatoes, and vegetables.</p>
+</div>
+<span class="bento-card__arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"/></svg></span>
+</div>
+<div class="bento-card__media">
+<img src="/assets/img/home/bento-protection.webp" width="640" height="360" alt="Precision crop spraying over a lush green field" loading="lazy" decoding="async">
+</div>
+</a>
+<a class="bento-card" href="/products/fertilizers/">
+<div class="bento-card__head">
+<div>
+<h3>Seeds &amp; Plant Nutrition</h3>
+<p>High-yielding DEKALB hybrid maize seed alongside foliar and water-soluble fertilisers.</p>
+</div>
+<span class="bento-card__arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"/></svg></span>
+</div>
+<div class="bento-card__media">
+<img src="/assets/img/home/bento-nutrition.webp" width="640" height="360" alt="Agronomist inspecting healthy maize and coffee plants with a clipboard" loading="lazy" decoding="async">
+</div>
+</a>
+<a class="bento-card" href="/services/">
+<div class="bento-card__head">
+<div>
+<h3>Agricultural Guidance</h3>
+<p>Countrywide field visits, farmer training, and tailored spray programmes from UCCL agronomists.</p>
+</div>
+<span class="bento-card__arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"/></svg></span>
+</div>
+<div class="bento-card__media">
+<img src="/assets/img/home/bento-agronomy.webp" width="640" height="360" alt="Ugandan agronomist advising a farmer in a green field" loading="lazy" decoding="async">
+</div>
+</a>
+</div>
+</div>
+</section>
+
+<section class="section section--tight section--alt" aria-labelledby="popular-h">
+<div class="container">
+<div class="section__head section__head--row">
+<div><h2 id="popular-h">Popular products this season</h2></div>
+<a class="link-arrow" href="/products/">Browse all products</a>
+</div>
+<div class="grid grid--cards">{{{html.featured_cards}}}</div>
+</div>
+</section>
+
+<section class="section section--tight" aria-labelledby="brands-h">
+<div class="container">
+<div class="section__head"><h2 id="brands-h">Authorised distributor for global brands</h2><p>We import and supply genuine inputs from the companies below.</p></div>
+{{{html.partners}}}
+</div>
+</section>
+
+<section class="section section--alt" aria-labelledby="news-h">
+<div class="container">
+<div class="section__head section__head--row">
+<div><h2 id="news-h">Field Guides &amp; Seasonal Advice</h2></div>
+<a class="btn btn--lime btn--sm" href="/news/"><span>All News &amp; Tips</span><span class="btn__circle" aria-hidden="true"><svg class="icon"><use href="#i-arrow-right"/></svg></span></a>
+</div>
+<div class="grid grid--3 stories-grid">{{{html.latest_news}}}</div>
+</div>
+</section>
+
+<section class="section" aria-labelledby="faq-h">
+<div class="container">
+<div class="faq-split">
+<div class="faq-split__lead">
+<h2 id="faq-h">Frequently Asked Questions</h2>
+<p>Quick answers on ordering genuine inputs, reading product labels, and booking an agronomist across Uganda.</p>
+<div class="faq-trust">
+<div class="faq-trust__head">
+<span class="faq-trust__icon" aria-hidden="true"><svg class="icon"><use href="#i-shield"/></svg></span>
+<div>
+<p class="faq-trust__title">Trust quality. Buy genuine.</p>
+<p class="faq-trust__sub">Avoid fake agro-inputs</p>
+</div>
+</div>
+<ul class="faq-trust__list" role="list">
+<li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Verify intact seals and clear manufacturer labels</li>
+<li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Purchase only from UCCL Kampala or verified dealers</li>
+</ul>
+<a class="btn btn--lime btn--sm" href="/news/avoid-fake-agro-inputs/"><span>Read Safety Guide</span><span class="btn__circle" aria-hidden="true"><svg class="icon"><use href="#i-arrow-right"/></svg></span></a>
+</div>
+</div>
+<div class="faq-accordion">
+<details name="home-faq" open>
+<summary>What kind of farmers does Uganda Crop Care work with?</summary>
+<div class="faq-accordion__body"><p>We support both smallholder farmers and large commercial estates across coffee, maize, potatoes, vegetables, bananas, and floriculture with registered inputs and tailored agronomy advice.</p></div>
+</details>
+<details name="home-faq">
+<summary>How do I find the right product for my crop problem?</summary>
+<div class="faq-accordion__body"><p>Use the <a href="#finder">crop and problem finder</a> at the top of this page or browse our <a href="/crops/">crop guides</a> to shortlist registered solutions, then always check the product label and safety sheet before spraying.</p></div>
+</details>
+<details name="home-faq">
+<summary>Are your products available outside Kampala?</summary>
+<div class="faq-accordion__body"><p>Yes. You can collect directly from our Kampala office or buy through our network of verified agro-dealers across Uganda. Visit the <a href="/dealers/">dealers page</a> or message us on WhatsApp for your nearest stockist.</p></div>
+</details>
+<details name="home-faq">
+<summary>How can I book a farm visit or farmer training?</summary>
+<div class="faq-accordion__body"><p>Our countrywide agronomy team conducts farm visits, field demonstrations, and group trainings. You can request a visit directly on our <a href="/services/#book">services booking page</a>.</p></div>
+</details>
+<details name="home-faq">
+<summary>How do I make sure the agro-inputs I buy are genuine?</summary>
+<div class="faq-accordion__body"><p>Inspect the tamper-evident seal and printed label, avoid suspiciously cheap stock, and purchase only from UCCL Kampala or an authorised dealer. Read more on our <a href="/safety/">safety &amp; labels</a> page.</p></div>
+</details>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section section--alt" aria-labelledby="alerts-h">
+<div class="container">
+<div class="split">
+<div class="stack"><h2 id="alerts-h">Get planting tips and pest alerts for your crops</h2><p>Tell us what you grow. We will send seasonal reminders, pest warnings and new stock updates by WhatsApp or email.</p></div>
+<div class="form-card"><!-- @include partials/form-alerts.html --></div>
+</div>
+</div>
+</section>
+
+<section class="section cta-photo-section" aria-labelledby="svc-h">
+<div class="container">
+<div class="cta-photo on-dark">
+<img class="cta-photo__bg" src="/assets/img/home/cta-farmer.webp" width="1200" height="480" alt="Smiling Ugandan farmer standing in a lush green field" loading="lazy" decoding="async">
+<div class="cta-photo__content">
+<h2 id="svc-h">Need Advice for Your Next Spray?</h2>
+<p>Book a visit with a Uganda Crop Care agronomist for crop diagnosis, label guidance, and tailored spray programmes.</p>
+<a class="btn btn--lime" href="/services/#book"><span>Book a Farm Visit</span><span class="btn__circle" aria-hidden="true"><svg class="icon"><use href="#i-arrow-right"/></svg></span></a>
+</div>
+</div>
+</div>
+</section>

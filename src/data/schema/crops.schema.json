@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "UCCL crop pages",
+  "type": "object",
+  "required": ["crops"],
+  "properties": {
+    "_note": { "type": "string" },
+    "crops": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["slug", "label", "phrase", "intro", "groups", "tips"],
+        "additionalProperties": false,
+        "properties": {
+          "slug": { "type": "string" },
+          "label": { "type": "string" },
+          "phrase": { "type": "string" },
+          "intro": { "type": "string", "maxLength": 400 },
+          "tips": { "type": ["string", "null"], "description": "Slug of a news item shown as a planting-tips block" },
+          "groups": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["type", "problems"],
+              "additionalProperties": false,
+              "properties": {
+                "type": { "type": "string", "enum": ["disease", "pest", "weed", "nutrition", "seed"] },
+                "problems": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["target", "featured"],
+                    "additionalProperties": false,
+                    "properties": {
+                      "target": { "type": "string" },
+                      "featured": { "type": "array", "items": { "type": "string" } }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

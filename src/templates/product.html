@@ -1,0 +1,32 @@
+<div class="container">
+{{{breadcrumb}}}
+<article class="product">
+<div class="product__media">{{{ph.pack}}}</div>
+<div class="product__main stack">
+<header class="product__head">
+<div class="product__badges"><span class="badge badge--{{product.category}}">{{product.typeLabel}}</span>{{#if product.sub}}<span class="badge badge--outline">{{product.sub.label}}</span>{{/if}}{{#if product.brand}}<span class="badge badge--outline">{{product.brand}}</span>{{/if}}</div>
+<h1>{{product.name}}</h1>
+</header>
+<section class="stack" aria-labelledby="about-h"><h2 class="visually-hidden" id="about-h">About {{product.name}}</h2>{{{ph.about}}}</section>
+{{{ph.chips}}}
+{{{ph.keyfacts}}}
+{{{ph.safety}}}
+<section class="panel panel--outline" aria-labelledby="docs-h"><h2 class="panel__title" id="docs-h">Label and safety data sheet</h2>{{{ph.docs}}}</section>
+<section class="stack" aria-labelledby="order-h"><h2 class="visually-hidden" id="order-h">Order {{product.name}}</h2>{{{ph.actions}}}</section>
+{{{ph.pesticide}}}
+</div>
+</article>
+</div>
+<section class="section section--alt" id="enquire" aria-labelledby="enquire-h">
+<div class="container">
+<div class="split split--wide-start">
+<div class="form-card">
+<h2 id="enquire-h">Ask about {{product.name}}</h2>
+<p>Tell us what you need and we will reply by phone or WhatsApp. We confirm price and availability when you ask.</p>
+<!-- @include partials/form-enquiry.html -->
+</div>
+<div class="callout"><h3 class="panel__title mb-0">Prefer to talk?</h3><p>Call {{x.phone}} or message us on WhatsApp. {{{html.hours}}}</p><p class="cluster"><a class="btn btn--whatsapp btn--sm" href="{{product.wa}}" data-wa-context="product-enquiry">WhatsApp</a><a class="btn btn--outline btn--sm" href="{{x.tel}}">Call us</a></p></div>
+</div>
+</div>
+</section>
+{{{ph.related}}}

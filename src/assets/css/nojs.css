@@ -1,0 +1,7 @@
+/* Loaded only inside <noscript>: hide controls that need JavaScript */
+.js-only {
+  display: none;
+}
+.nojs-only {
+  display: revert;
+}

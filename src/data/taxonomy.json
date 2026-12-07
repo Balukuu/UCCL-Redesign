@@ -1,0 +1,720 @@
+{
+  "categories": [
+    {
+      "id": "fungicide",
+      "slug": "fungicides",
+      "label": "Fungicides & nematicides",
+      "short": "Fungicides",
+      "type": "Fungicide",
+      "pesticide": true,
+      "intro": "Fungicides protect crops from diseases such as rusts, blights and mildews. Search by crop or disease, or browse the full range. This group also includes nematicides for soil pests. Always check the label for crop, rate and timing.",
+      "subgroups": [
+        {
+          "id": "nematicide",
+          "label": "Nematicides",
+          "type": "Nematicide"
+        }
+      ],
+      "range_note": []
+    },
+    {
+      "id": "herbicide",
+      "slug": "herbicides",
+      "label": "Herbicides",
+      "short": "Herbicides",
+      "type": "Herbicide",
+      "pesticide": true,
+      "intro": "Herbicides control weeds. Burndown products clear fields before planting, pre-emergent products are applied before weeds come up, and post-emergent products treat weeds that are already growing. Check the label for the right crop.",
+      "subgroups": [
+        {
+          "id": "burndown",
+          "label": "Burndown",
+          "type": "Non-selective herbicide"
+        },
+        {
+          "id": "pre-emergent",
+          "label": "Pre-emergent",
+          "type": "Pre-emergence herbicide"
+        },
+        {
+          "id": "post-emergent",
+          "label": "Post-emergent",
+          "type": "Post-emergence herbicide"
+        }
+      ],
+      "range_note": []
+    },
+    {
+      "id": "insecticide",
+      "slug": "insecticides",
+      "label": "Insecticides",
+      "short": "Insecticides",
+      "type": "Insecticide",
+      "pesticide": true,
+      "intro": "Insecticides protect crops and stored produce from pests such as armyworm, bollworm, whitefly and aphids. Choose by crop or pest, and read the label for the correct use.",
+      "subgroups": [],
+      "range_note": []
+    },
+    {
+      "id": "fertilizer",
+      "slug": "fertilizers",
+      "label": "Fertilizers",
+      "short": "Fertilizers",
+      "type": "Fertiliser",
+      "pesticide": false,
+      "intro": "Foliar and water-soluble fertilisers feed crops at key growth stages. Field and greenhouse fertilisers are available on request. Contact us for our current range.",
+      "subgroups": [
+        {
+          "id": "foliar",
+          "label": "Foliar",
+          "type": "Foliar fertiliser"
+        },
+        {
+          "id": "water-soluble",
+          "label": "Water-soluble",
+          "type": "Water-soluble fertiliser"
+        },
+        {
+          "id": "field-greenhouse",
+          "label": "Field & greenhouse",
+          "type": "Fertiliser"
+        }
+      ],
+      "range_note": ["Field & greenhouse fertilisers"]
+    },
+    {
+      "id": "seed",
+      "slug": "seeds",
+      "label": "Seeds",
+      "short": "Seeds",
+      "type": "Seed",
+      "pesticide": false,
+      "intro": "Hybrid maize seed from DEKALB for farms across Uganda. Contact us about vegetable seed and current availability.",
+      "subgroups": [],
+      "range_note": ["Vegetable seeds"]
+    },
+    {
+      "id": "biological",
+      "slug": "biologicals-seed-treatment",
+      "label": "Biologicals & seed treatment",
+      "short": "Biologicals & seed treatment",
+      "type": "Product",
+      "pesticide": true,
+      "intro": "Seed treatments, soybean inoculants, a biological product and a growth regulator. Post-harvest treatment chemicals and molluscicides are also available. Contact us for our current range.",
+      "subgroups": [
+        {
+          "id": "inoculant",
+          "label": "Inoculants",
+          "type": "Seed inoculant"
+        },
+        {
+          "id": "biological",
+          "label": "Biologicals",
+          "type": "Biological product"
+        },
+        {
+          "id": "seed-treatment",
+          "label": "Seed treatment",
+          "type": "Seed treatment"
+        },
+        {
+          "id": "growth-regulator",
+          "label": "Growth regulators",
+          "type": "Plant growth regulator"
+        }
+      ],
+      "range_note": ["Post-harvest treatment chemicals", "Molluscicides"]
+    },
+    {
+      "id": "equipment",
+      "slug": "equipment",
+      "label": "Equipment",
+      "short": "Equipment",
+      "type": "Equipment",
+      "pesticide": false,
+      "intro": "Farm equipment to help you apply and grow better. Contact us for our current range.",
+      "subgroups": [],
+      "range_note": ["Knapsack sprayers", "Irrigation systems", "Greenhouse plastic"]
+    }
+  ],
+  "crops": [
+    {
+      "slug": "coffee",
+      "label": "Coffee",
+      "group": "coffee",
+      "phrase": "coffee"
+    },
+    {
+      "slug": "tea",
+      "label": "Tea",
+      "group": "tea",
+      "phrase": "tea"
+    },
+    {
+      "slug": "sugarcane",
+      "label": "Sugarcane",
+      "group": "sugarcane",
+      "phrase": "sugarcane"
+    },
+    {
+      "slug": "maize",
+      "label": "Maize",
+      "group": "maize",
+      "phrase": "maize"
+    },
+    {
+      "slug": "wheat",
+      "label": "Wheat",
+      "group": "wheat-barley",
+      "phrase": "wheat"
+    },
+    {
+      "slug": "barley",
+      "label": "Barley",
+      "group": "wheat-barley",
+      "phrase": "barley"
+    },
+    {
+      "slug": "soybean",
+      "label": "Soybean",
+      "group": "soybean-groundnut",
+      "phrase": "soybean"
+    },
+    {
+      "slug": "groundnut",
+      "label": "Groundnut",
+      "group": "soybean-groundnut",
+      "phrase": "groundnut"
+    },
+    {
+      "slug": "potatoes",
+      "label": "Potatoes",
+      "group": "potatoes",
+      "phrase": "potatoes"
+    },
+    {
+      "slug": "tomatoes",
+      "label": "Tomatoes",
+      "group": "tomatoes",
+      "phrase": "tomatoes"
+    },
+    {
+      "slug": "french-beans",
+      "label": "French beans",
+      "group": "vegetables",
+      "phrase": "French beans"
+    },
+    {
+      "slug": "onions",
+      "label": "Onions",
+      "group": "vegetables",
+      "phrase": "onions"
+    },
+    {
+      "slug": "cabbage",
+      "label": "Cabbage",
+      "group": "vegetables",
+      "phrase": "cabbage"
+    },
+    {
+      "slug": "broccoli",
+      "label": "Broccoli",
+      "group": "vegetables",
+      "phrase": "broccoli"
+    },
+    {
+      "slug": "peas",
+      "label": "Peas",
+      "group": "vegetables",
+      "phrase": "peas"
+    },
+    {
+      "slug": "snow-peas",
+      "label": "Snow peas",
+      "group": "vegetables",
+      "phrase": "snow peas"
+    },
+    {
+      "slug": "eggplant",
+      "label": "Eggplant",
+      "group": "vegetables",
+      "phrase": "eggplant"
+    },
+    {
+      "slug": "vegetables",
+      "label": "Vegetables",
+      "group": "vegetables",
+      "phrase": "vegetables"
+    },
+    {
+      "slug": "roses",
+      "label": "Roses",
+      "group": "flowers-roses",
+      "phrase": "roses"
+    },
+    {
+      "slug": "carnations",
+      "label": "Carnations",
+      "group": "flowers-roses",
+      "phrase": "carnations"
+    },
+    {
+      "slug": "statice",
+      "label": "Statice",
+      "group": "flowers-roses",
+      "phrase": "statice"
+    },
+    {
+      "slug": "lisianthus",
+      "label": "Lisianthus",
+      "group": "flowers-roses",
+      "phrase": "lisianthus"
+    },
+    {
+      "slug": "ornamentals",
+      "label": "Flowers & ornamentals",
+      "group": "flowers-roses",
+      "phrase": "flowers and ornamentals"
+    },
+    {
+      "slug": "tobacco",
+      "label": "Tobacco",
+      "group": "tobacco",
+      "phrase": "tobacco"
+    },
+    {
+      "slug": "cotton",
+      "label": "Cotton",
+      "group": "cotton",
+      "phrase": "cotton"
+    },
+    {
+      "slug": "grapes",
+      "label": "Grapes",
+      "group": null,
+      "phrase": "grapes"
+    },
+    {
+      "slug": "citrus",
+      "label": "Citrus",
+      "group": null,
+      "phrase": "citrus"
+    },
+    {
+      "slug": "mango",
+      "label": "Mango",
+      "group": null,
+      "phrase": "mango"
+    },
+    {
+      "slug": "avocado",
+      "label": "Avocados",
+      "group": null,
+      "phrase": "avocados"
+    },
+    {
+      "slug": "passion-fruit",
+      "label": "Passion fruit",
+      "group": null,
+      "phrase": "passion fruit"
+    },
+    {
+      "slug": "rice",
+      "label": "Rice",
+      "group": null,
+      "phrase": "rice"
+    },
+    {
+      "slug": "sunflower",
+      "label": "Sunflower",
+      "group": null,
+      "phrase": "sunflower"
+    },
+    {
+      "slug": "oilseeds",
+      "label": "Oilseeds",
+      "group": null,
+      "phrase": "oilseeds"
+    },
+    {
+      "slug": "all-crops",
+      "label": "All crops",
+      "group": "all",
+      "phrase": "all crops"
+    }
+  ],
+  "crop_pages": [
+    {
+      "slug": "coffee",
+      "label": "Coffee",
+      "phrase": "coffee"
+    },
+    {
+      "slug": "tea",
+      "label": "Tea",
+      "phrase": "tea"
+    },
+    {
+      "slug": "sugarcane",
+      "label": "Sugarcane",
+      "phrase": "sugarcane"
+    },
+    {
+      "slug": "maize",
+      "label": "Maize",
+      "phrase": "maize"
+    },
+    {
+      "slug": "wheat-barley",
+      "label": "Wheat & barley",
+      "phrase": "wheat and barley"
+    },
+    {
+      "slug": "soybean-groundnut",
+      "label": "Soybean & groundnut",
+      "phrase": "soybean and groundnut"
+    },
+    {
+      "slug": "potatoes",
+      "label": "Potatoes",
+      "phrase": "potatoes"
+    },
+    {
+      "slug": "tomatoes",
+      "label": "Tomatoes",
+      "phrase": "tomatoes"
+    },
+    {
+      "slug": "vegetables",
+      "label": "Vegetables",
+      "phrase": "vegetables"
+    },
+    {
+      "slug": "flowers-roses",
+      "label": "Flowers & roses",
+      "phrase": "flowers and roses"
+    },
+    {
+      "slug": "tobacco",
+      "label": "Tobacco",
+      "phrase": "tobacco"
+    },
+    {
+      "slug": "cotton",
+      "label": "Cotton",
+      "phrase": "cotton"
+    }
+  ],
+  "targets": [
+    {
+      "slug": "coffee-leaf-rust",
+      "label": "Coffee leaf rust",
+      "type": "disease",
+      "phrase": "coffee leaf rust"
+    },
+    {
+      "slug": "coffee-berry-disease",
+      "label": "Coffee berry disease (CBD)",
+      "type": "disease",
+      "phrase": "coffee berry disease"
+    },
+    {
+      "slug": "cereal-rusts",
+      "label": "Rusts in wheat & barley",
+      "type": "disease",
+      "phrase": "rusts"
+    },
+    {
+      "slug": "cereal-leaf-spots",
+      "label": "Leaf spots, blotches & scald in cereals",
+      "type": "disease",
+      "phrase": "leaf spots and blotches"
+    },
+    {
+      "slug": "septoria",
+      "label": "Septoria leaf spot",
+      "type": "disease",
+      "phrase": "Septoria"
+    },
+    {
+      "slug": "powdery-mildew",
+      "label": "Powdery mildew",
+      "type": "disease",
+      "phrase": "powdery mildew"
+    },
+    {
+      "slug": "downy-mildew",
+      "label": "Downy mildew",
+      "type": "disease",
+      "phrase": "downy mildew"
+    },
+    {
+      "slug": "late-blight",
+      "label": "Late blight",
+      "type": "disease",
+      "phrase": "late blight"
+    },
+    {
+      "slug": "early-blight",
+      "label": "Early blight",
+      "type": "disease",
+      "phrase": "early blight"
+    },
+    {
+      "slug": "botrytis",
+      "label": "Botrytis (grey mould)",
+      "type": "disease",
+      "phrase": "Botrytis"
+    },
+    {
+      "slug": "black-spot",
+      "label": "Black spot",
+      "type": "disease",
+      "phrase": "black spot"
+    },
+    {
+      "slug": "bean-rust",
+      "label": "Bean rust",
+      "type": "disease",
+      "phrase": "rust"
+    },
+    {
+      "slug": "anthracnose",
+      "label": "Anthracnose",
+      "type": "disease",
+      "phrase": "anthracnose"
+    },
+    {
+      "slug": "angular-leaf-spot",
+      "label": "Angular leaf spot",
+      "type": "disease",
+      "phrase": "angular leaf spot"
+    },
+    {
+      "slug": "bacterial-blight",
+      "label": "Bacterial blight",
+      "type": "disease",
+      "phrase": "bacterial blight"
+    },
+    {
+      "slug": "carnation-rust",
+      "label": "Carnation rust & ring spot",
+      "type": "disease",
+      "phrase": "rust and ring spot"
+    },
+    {
+      "slug": "grey-leaf-spot",
+      "label": "Grey leaf spot",
+      "type": "disease",
+      "phrase": "grey leaf spot"
+    },
+    {
+      "slug": "leaf-blight",
+      "label": "Leaf blight",
+      "type": "disease",
+      "phrase": "leaf blight"
+    },
+    {
+      "slug": "maize-rust",
+      "label": "Common rust",
+      "type": "disease",
+      "phrase": "common rust"
+    },
+    {
+      "slug": "purple-blotch",
+      "label": "Purple blotch",
+      "type": "disease",
+      "phrase": "purple blotch"
+    },
+    {
+      "slug": "rice-blast",
+      "label": "Rice blast",
+      "type": "disease",
+      "phrase": "rice blast"
+    },
+    {
+      "slug": "ascochyta",
+      "label": "Ascochyta blight",
+      "type": "disease",
+      "phrase": "Ascochyta"
+    },
+    {
+      "slug": "fall-armyworm",
+      "label": "Fall armyworm",
+      "type": "pest",
+      "phrase": "fall armyworm"
+    },
+    {
+      "slug": "armyworm",
+      "label": "Armyworm",
+      "type": "pest",
+      "phrase": "armyworm"
+    },
+    {
+      "slug": "stalk-borer",
+      "label": "Stalk borer",
+      "type": "pest",
+      "phrase": "stalk borer"
+    },
+    {
+      "slug": "cutworm",
+      "label": "Cutworm",
+      "type": "pest",
+      "phrase": "cutworms"
+    },
+    {
+      "slug": "bollworm",
+      "label": "Bollworm",
+      "type": "pest",
+      "phrase": "bollworms"
+    },
+    {
+      "slug": "thrips",
+      "label": "Thrips",
+      "type": "pest",
+      "phrase": "thrips"
+    },
+    {
+      "slug": "aphids",
+      "label": "Aphids",
+      "type": "pest",
+      "phrase": "aphids"
+    },
+    {
+      "slug": "whitefly",
+      "label": "Whitefly",
+      "type": "pest",
+      "phrase": "whitefly"
+    },
+    {
+      "slug": "jassids",
+      "label": "Jassids",
+      "type": "pest",
+      "phrase": "jassids"
+    },
+    {
+      "slug": "termites",
+      "label": "Termites",
+      "type": "pest",
+      "phrase": "termites"
+    },
+    {
+      "slug": "tuta-absoluta",
+      "label": "Tuta absoluta",
+      "type": "pest",
+      "phrase": "tuta absoluta"
+    },
+    {
+      "slug": "diamondback-moth",
+      "label": "Diamondback moth",
+      "type": "pest",
+      "phrase": "diamondback moth"
+    },
+    {
+      "slug": "fruit-fly",
+      "label": "Fruit fly",
+      "type": "pest",
+      "phrase": "fruit fly"
+    },
+    {
+      "slug": "tuber-moth",
+      "label": "Potato tuber moth",
+      "type": "pest",
+      "phrase": "potato tuber moth"
+    },
+    {
+      "slug": "stink-bug",
+      "label": "Stink bug",
+      "type": "pest",
+      "phrase": "stink bug"
+    },
+    {
+      "slug": "semi-loopers",
+      "label": "Semi-loopers",
+      "type": "pest",
+      "phrase": "semi-loopers"
+    },
+    {
+      "slug": "mites",
+      "label": "Mites",
+      "type": "pest",
+      "phrase": "mites"
+    },
+    {
+      "slug": "nematodes",
+      "label": "Nematodes",
+      "type": "pest",
+      "phrase": "nematodes"
+    },
+    {
+      "slug": "public-health-pests",
+      "label": "Household & public health pests",
+      "type": "pest",
+      "phrase": "household and public health pests"
+    },
+    {
+      "slug": "weeds",
+      "label": "Weeds",
+      "type": "weed",
+      "phrase": "weeds"
+    },
+    {
+      "slug": "nutrition",
+      "label": "Crop nutrition",
+      "type": "nutrition",
+      "phrase": "crop nutrition"
+    },
+    {
+      "slug": "lodging",
+      "label": "Lodging control",
+      "type": "nutrition",
+      "phrase": "lodging control"
+    },
+    {
+      "slug": "seed-soil-diseases",
+      "label": "Seed- & soil-borne diseases",
+      "type": "seed",
+      "phrase": "seed- and soil-borne diseases"
+    },
+    {
+      "slug": "seed-inoculation",
+      "label": "Inoculants & seed treatment",
+      "type": "seed",
+      "phrase": "seed inoculation"
+    },
+    {
+      "slug": "hybrid-seed",
+      "label": "Hybrid seed",
+      "type": "seed",
+      "phrase": "hybrid seed"
+    }
+  ],
+  "brands": [
+    {
+      "slug": "dekalb",
+      "label": "DEKALB"
+    }
+  ],
+  "target_types": [
+    {
+      "id": "disease",
+      "label": "Diseases"
+    },
+    {
+      "id": "pest",
+      "label": "Pests"
+    },
+    {
+      "id": "weed",
+      "label": "Weeds"
+    },
+    {
+      "id": "nutrition",
+      "label": "Nutrition & growth"
+    },
+    {
+      "id": "seed",
+      "label": "Seed"
+    }
+  ]
+}

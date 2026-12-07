@@ -1,0 +1,25 @@
+<!--meta {"path":"/dealers/","title":"Find a UCCL Dealer or Stockist in Uganda | Uganda Crop Care","description":"Find Uganda Crop Care dealers and stockists by region or district. Call or message a dealer on WhatsApp, or visit our head office in Kampala.","crumbs":[["Dealers",null]],"og":"og-default","bodyClass":"page--dealers"} -->
+<div class="page-head"><div class="container">{{{breadcrumb}}}<h1>Find a dealer</h1><p>Buy genuine UCCL products close to your farm. Call or message a dealer in one tap.</p></div></div>
+<section class="section section--tight" aria-labelledby="dl-h">
+<div class="container">
+<h2 class="visually-hidden" id="dl-h">Dealers and stockists</h2>
+<div data-filter-list="dealers">
+<div class="grid grid--2 js-only">
+<div class="field"><label class="field__label" for="dealer-region">Region</label><select class="select" id="dealer-region" data-filter-select="region"><option value="">All regions</option>{{{html.dealer_regions}}}</select></div>
+<div class="field"><label class="field__label" for="dealer-district">District</label><select class="select" id="dealer-district" data-filter-select="district"><option value="">All districts</option>{{{html.dealer_districts}}}</select></div>
+</div>
+<p class="muted mt-4" data-filter-count aria-hidden="true"></p>
+<div class="grid grid--cards mt-4">{{{html.dealer_cards}}}</div>
+<div class="empty mt-4" data-filter-empty hidden><p><strong>No dealer found for that choice.</strong></p><p class="muted">Call or message us and we will point you to the nearest stockist.</p></div>
+</div>
+<div class="callout mt-8"><h3 class="panel__title mb-0">More dealers are being added</h3><p>We are building our dealer list. Until then, call or message us and we will tell you where to collect, or arrange delivery.</p><p class="cluster"><a class="btn btn--whatsapp btn--sm" href="{{x.wa}}" data-wa-context="dealers">WhatsApp</a><a class="btn btn--outline btn--sm" href="{{x.tel}}">Call {{x.phone}}</a></p></div>
+</div>
+</section>
+<section class="section section--tight" aria-labelledby="map-h">
+<div class="container">
+<h2 id="map-h" class="section__title">Map</h2>
+<div class="map-box mt-4" data-map>
+{{#if x.has_coords}}<p>The map loads only when you ask, to keep this page fast.</p><button class="btn" type="button" data-map-load>Load map</button>{{else}}<p class="muted">Exact map pins are coming soon.</p><a class="btn btn--outline" href="{{x.osm}}" rel="noopener">Find our head office on OpenStreetMap</a>{{/if}}
+</div>
+</div>
+</section>

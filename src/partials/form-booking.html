@@ -1,0 +1,22 @@
+<form class="form" id="booking-form" data-form="booking" data-route="bookings" {{{x.form_attrs}}} novalidate>
+<div class="alert alert--error" data-error-summary role="alert" tabindex="-1" hidden></div>
+<div class="field"><label class="field__label" for="bk-service">Service</label><select class="select" id="bk-service" name="service" required><option value="">Choose a service</option><option>Farmer training</option><option>Farm visit by an agronomist</option><option>Agronomy advice</option></select><p class="field__error" id="bk-service-err"></p></div>
+<div class="form__row form__row--2">
+<div class="field"><label class="field__label" for="bk-name">Your name</label><input type="text" class="input" id="bk-name" name="name" required autocomplete="name"><p class="field__error" id="bk-name-err"></p></div>
+<div class="field"><label class="field__label" for="bk-org">Organisation <span class="field__opt">(optional)</span></label><input type="text" class="input" id="bk-org" name="organisation" autocomplete="organization"></div>
+</div>
+<div class="form__row form__row--2">
+<div class="field"><label class="field__label" for="bk-phone">Phone <span class="field__opt">(WhatsApp if possible)</span></label><input class="input" id="bk-phone" name="phone" type="tel" inputmode="tel" required autocomplete="tel" placeholder="0772 123456"><p class="field__error" id="bk-phone-err"></p></div>
+<div class="field"><label class="field__label" for="bk-district">District</label><input type="text" class="input" id="bk-district" name="district" required autocomplete="address-level2" placeholder="For example, Mukono"><p class="field__error" id="bk-district-err"></p></div>
+</div>
+<div class="form__row form__row--2">
+<div class="field"><label class="field__label" for="bk-crops">Crop(s)</label><input type="text" class="input" id="bk-crops" name="crops" required placeholder="For example, coffee and maize"><p class="field__error" id="bk-crops-err"></p></div>
+<div class="field"><label class="field__label" for="bk-acres">Farm size in acres <span class="field__opt">(optional)</span></label><input class="input" id="bk-acres" name="acres" type="number" min="0" step="any" inputmode="decimal"></div>
+</div>
+<div class="field"><label class="field__label" for="bk-date">Preferred date <span class="field__opt">(optional)</span></label><input class="input" id="bk-date" name="date" type="date"></div>
+<div class="field"><label class="field__label" for="bk-notes">Notes <span class="field__opt">(optional)</span></label><textarea class="textarea" id="bk-notes" name="notes" rows="3"></textarea></div>
+<div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+<div class="field"><label class="choice"><input type="checkbox" name="consent" id="bk-consent" required data-label="Consent"><span class="choice__text">I agree that Uganda Crop Care may use these details to arrange this service. <a href="/privacy/">Read the privacy notice</a>.</span></label><p class="field__error" id="bk-consent-err"></p></div>
+<button class="btn btn--block" type="submit">Send booking request</button>
+<p class="muted" data-form-status role="status" aria-live="polite"></p>
+</form>

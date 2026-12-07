@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "UCCL site settings",
+  "type": "object",
+  "required": [
+    "legal_name",
+    "url",
+    "address",
+    "phones",
+    "whatsapp",
+    "email",
+    "hours",
+    "social",
+    "partners",
+    "config",
+    "form_routes"
+  ],
+  "properties": {
+    "legal_name": { "type": "string" },
+    "url": { "type": "string", "pattern": "^https://" },
+    "email": {
+      "type": "object",
+      "required": ["primary"],
+      "properties": { "primary": { "type": "string", "pattern": "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$" } }
+    },
+    "whatsapp": {
+      "type": "object",
+      "required": ["e164"],
+      "properties": { "e164": { "type": "string", "pattern": "^2567[0-9]{8}$" } }
+    },
+    "config": {
+      "type": "object",
+      "required": ["FORM_ENDPOINT", "PAYMENTS_ENABLED", "SHOW_PRICES"],
+      "properties": {
+        "FORM_ENDPOINT": { "type": "string" },
+        "PAYMENTS_ENABLED": { "type": "boolean" },
+        "SHOW_PRICES": { "type": "boolean" }
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "UCCL news / farm tip",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["slug", "title", "date", "type", "excerpt", "body"],
+    "additionalProperties": false,
+    "properties": {
+      "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+      "title": { "type": "string", "minLength": 5, "maxLength": 90 },
+      "date": { "type": ["string", "null"], "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$" },
+      "type": { "type": "string", "enum": ["news", "tips"] },
+      "source": { "type": "string" },
+      "image": { "type": ["string", "null"] },
+      "excerpt": { "type": "string", "minLength": 20, "maxLength": 200 },
+      "body": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "object",
+          "required": ["type"],
+          "additionalProperties": false,
+          "properties": {
+            "type": { "type": "string", "enum": ["p", "ul", "ol", "h2"] },
+            "text": { "type": "string" },
+            "items": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      },
+      "related_products": { "type": "array", "items": { "type": "string" } },
+      "related_crop": { "type": ["string", "null"] }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+<dialog class="sheet sheet--right js-only" id="order-drawer" aria-labelledby="order-drawer-title">
+<div class="sheet__scrim" data-sheet-close></div>
+<div class="sheet__panel">
+<div class="sheet__head"><h2 class="sheet__title" id="order-drawer-title">Your order list</h2><button class="icon-btn" type="button" data-sheet-close aria-label="Close order list"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"/></svg></button></div>
+<div class="sheet__body" id="order-drawer-body"></div>
+<div class="sheet__foot" id="order-drawer-foot" hidden><a class="btn btn--accent" href="/order/">Review and send</a><button class="btn btn--ghost btn--sm" type="button" data-clear-order>Clear list</button></div>
+</div>
+</dialog>
+<dialog class="sheet sheet--left js-only" id="nav-drawer" aria-label="Menu">
+<div class="sheet__scrim" data-sheet-close></div>
+<div class="sheet__panel">
+<div class="sheet__head"><h2 class="sheet__title">Menu</h2><button class="icon-btn" type="button" data-sheet-close aria-label="Close menu"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"/></svg></button></div>
+<div class="sheet__body">
+{{{html.mobile_nav}}}
+<h3 class="drawer-h">Product categories</h3>
+<ul class="footer__list drawer-cats">{{{html.footer_cats}}}</ul>
+</div>
+<div class="sheet__foot">
+<a class="btn btn--whatsapp" href="{{x.wa}}" data-wa-context="menu"><svg class="icon icon--xs" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg> WhatsApp us</a>
+<a class="btn btn--outline" href="{{x.tel}}"><svg class="icon icon--xs" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg> Call&nbsp;{{x.phone}}</a>
+</div>
+</div>
+</dialog>
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+<p class="visually-hidden" id="live-status" role="status" aria-live="polite" aria-atomic="true"></p>

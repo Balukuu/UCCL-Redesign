@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en-UG">
+<head>
+<!-- @include partials/head.html -->
+</head>
+<body class="{{meta.bodyClass}}">
+<!-- @include partials/sprite.html -->
+<a class="skip-link" href="#main">Skip to content</a>
+<!-- @include partials/header.html -->
+<main id="main" tabindex="-1">
+{{{body}}}
+</main>
+<!-- @include partials/footer.html -->
+<!-- @include partials/action-bar.html -->
+<!-- @include partials/drawers.html -->
+<script type="application/json" id="uccl-config">{{{config_json}}}</script>
+<script type="module" src="{{asset.main}}"></script>
+</body>
+</html>

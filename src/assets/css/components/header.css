@@ -1,0 +1,445 @@
+@layer components {
+  /* Header is a translucent material: content scrolls beneath it. It hides on scroll-down and returns on scroll-up. */
+  .site-header {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 50;
+    background: var(--glass-bg);
+    -webkit-backdrop-filter: var(--glass-blur);
+    backdrop-filter: var(--glass-blur);
+    transition:
+      transform 320ms var(--ease-out),
+      box-shadow var(--dur);
+    will-change: transform;
+  }
+  .site-header.is-scrolled {
+    box-shadow:
+      0 1px 0 rgb(0 0 0 / 0.07),
+      0 8px 24px rgb(0 0 0 / 0.04);
+  }
+  .site-header.is-hidden {
+    transform: translateY(-101%);
+  }
+  @media (prefers-contrast: more) {
+    .site-header {
+      border-block-end: 1px solid var(--color-ink);
+    }
+  }
+  .site-header__bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+    block-size: 72px;
+  }
+  @media (min-width: 1100px) {
+    .site-header__bar {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: var(--space-4);
+    }
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-3);
+    text-decoration: none;
+    color: var(--color-primary-900);
+    flex: none;
+    justify-self: start;
+  }
+  .brand__mark {
+    block-size: 38px;
+    inline-size: auto;
+  }
+  .brand__name {
+    white-space: nowrap;
+    display: grid;
+    line-height: 1.1;
+    font-weight: 750;
+    font-size: 1.05rem;
+    letter-spacing: -0.02em;
+    color: var(--color-primary-900);
+  }
+  .brand__name small {
+    font-weight: 500;
+    color: var(--color-ink-muted);
+    font-size: 0.72rem;
+    letter-spacing: 0;
+    display: none;
+  }
+  @media (min-width: 480px) {
+    .brand__name small {
+      display: block;
+    }
+  }
+  .site-header__tools {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: var(--space-2);
+    justify-self: end;
+  }
+  .badge-count {
+    position: absolute;
+    inset-block-start: 3px;
+    inset-inline-end: 1px;
+    min-inline-size: 18px;
+    block-size: 18px;
+    padding-inline: 4px;
+    border-radius: var(--radius-pill);
+    background: var(--color-accent-400);
+    color: var(--color-primary-900);
+    font-size: 0.7rem;
+    font-weight: 700;
+    line-height: 18px;
+    text-align: center;
+    transform: scale(1);
+    transition: transform 300ms var(--ease-out);
+  }
+  .badge-count[hidden] {
+    display: none;
+  }
+  .badge-count.is-bump {
+    animation: bump 380ms var(--ease-out);
+  }
+  @keyframes bump {
+    40% {
+      transform: scale(1.35);
+    }
+  }
+  .nav {
+    display: none;
+  }
+  .nav__list {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+    list-style: none;
+    padding: 0;
+  }
+  .nav__link {
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+    min-block-size: 38px;
+    padding-inline: 0.85rem;
+    border-radius: var(--radius-pill);
+    font-weight: 550;
+    font-size: 0.92rem;
+    text-decoration: none;
+    color: var(--color-ink);
+    transition:
+      background-color var(--dur-fast),
+      color var(--dur-fast);
+  }
+  @media (hover: hover) {
+    .nav__link:hover {
+      background: var(--color-tint);
+      color: var(--color-primary-900);
+    }
+  }
+  .nav__link[aria-current='page'] {
+    color: var(--color-primary-900);
+    background: var(--color-tint);
+    font-weight: 650;
+  }
+  .nav__item {
+    display: flex;
+    align-items: center;
+  } /* static on purpose: the mega panel inside it positions against the header */
+  .nav__toggle {
+    inline-size: 28px;
+    block-size: 28px;
+    margin-inline-start: -0.45rem;
+    margin-inline-end: 0.15rem;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+  }
+  .nav__toggle .icon {
+    inline-size: 0.95rem;
+    block-size: 0.95rem;
+    transition: transform var(--dur) var(--ease-out);
+  }
+  .nav__toggle[aria-expanded='true'] .icon {
+    transform: rotate(180deg);
+  }
+  /* Balanced centered desktop nav from 1100px up */
+  @media (min-width: 1100px) {
+    .nav {
+      display: block;
+      justify-self: center;
+    }
+    .menu-btn,
+    .site-header__call {
+      display: none;
+    }
+    .brand__name small {
+      display: none;
+    }
+  }
+  /* Phones: the bottom action bar already has Order list, so the header drops its bag (keeps 320px wide screens uncramped) */
+  @media (max-width: 767.98px) {
+    .site-header__tools [data-open-order] {
+      display: none;
+    }
+  }
+  .site-header__cta {
+    display: none;
+  }
+  @media (min-width: 768px) {
+    .site-header__cta {
+      display: inline-flex;
+    }
+  }
+  /* Mega menu */
+  .mega {
+    position: absolute;
+    inset-inline: 0;
+    inset-block-start: 100%;
+    background: var(--glass-bg);
+    -webkit-backdrop-filter: var(--glass-blur);
+    backdrop-filter: var(--glass-blur);
+    box-shadow: 0 24px 48px rgb(13 58 33 / 0.14);
+    border-block-start: 1px solid rgb(0 0 0 / 0.06);
+    padding-block: var(--space-6) var(--space-8);
+    animation: materialize 260ms var(--ease-out);
+    transform-origin: top center;
+  }
+  @keyframes materialize {
+    from {
+      opacity: 0;
+      transform: translateY(-8px) scale(0.99);
+      filter: blur(6px);
+    }
+  }
+  .mega__grid {
+    display: grid;
+    gap: var(--space-6) var(--space-8);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .mega__cat {
+    display: grid;
+    gap: var(--space-2);
+    align-content: start;
+  }
+  .mega__cat a {
+    text-decoration: none;
+  }
+  .mega__title {
+    font-weight: 700;
+    color: var(--color-primary-900);
+    letter-spacing: -0.01em;
+  }
+  .mega__sub {
+    font-size: var(--step--1);
+    color: var(--color-ink-muted);
+    padding-block: 0.15rem;
+    display: block;
+  }
+  .mega a:hover {
+    text-decoration: underline;
+  }
+  .mega__foot {
+    margin-block-start: var(--space-6);
+    padding-block-start: var(--space-4);
+    border-block-start: 1px solid var(--color-line);
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+    align-items: center;
+    justify-content: space-between;
+  }
+  /* Search */
+  .search {
+    position: relative;
+    flex: 1 1 14rem;
+    max-inline-size: 30rem;
+  }
+  .search__form {
+    position: relative;
+  }
+  .search__input {
+    inline-size: 100%;
+    min-block-size: 42px;
+    padding-inline: 2.6rem 1rem;
+    border: 0;
+    border-radius: var(--radius-pill);
+    background: rgb(23 32 27 / 0.06);
+    font-size: 1rem;
+    transition:
+      background-color var(--dur),
+      box-shadow var(--dur);
+    appearance: none;
+  }
+  .search__input::placeholder {
+    color: var(--color-ink-muted);
+  }
+  .search__input:focus {
+    background: #fff;
+    box-shadow: 0 0 0 2px var(--color-primary-700);
+    outline: none;
+  }
+  .search__icon {
+    position: absolute;
+    inset-inline-start: 0.8rem;
+    inset-block-start: 50%;
+    translate: 0 -50%;
+    inline-size: 1.2rem;
+    block-size: 1.2rem;
+    color: var(--color-ink-muted);
+    pointer-events: none;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.75;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .search__panel {
+    position: absolute;
+    inset-inline: 0;
+    inset-block-start: calc(100% + 8px);
+    background: #fff;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-3);
+    overflow: hidden;
+    z-index: 60;
+    min-inline-size: min(26rem, 92vw);
+    animation: materialize 200ms var(--ease-out);
+  }
+  .search__list {
+    list-style: none;
+    padding: var(--space-2);
+    max-block-size: min(60vh, 26rem);
+    overflow: auto;
+  }
+  .search__opt {
+    display: grid;
+    gap: 0.1rem;
+    padding: 0.6rem var(--space-3);
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    color: var(--color-ink);
+  }
+  .search__opt[aria-selected='true'],
+  .search__opt:hover {
+    background: var(--color-tint);
+  }
+  .search__opt-name {
+    font-weight: 650;
+  }
+  .search__opt-meta {
+    font-size: var(--step--1);
+    color: var(--color-ink-muted);
+  }
+  .search__all {
+    display: block;
+    padding: var(--space-3) var(--space-4);
+    border-block-start: 1px solid var(--color-line);
+    font-weight: 600;
+    color: var(--color-primary-700);
+    text-decoration: none;
+    background: var(--color-surface-alt);
+  }
+  .search__empty {
+    padding: var(--space-4);
+    color: var(--color-ink-muted);
+  }
+  .search-bar-m {
+    padding-block: 0 var(--space-4);
+  }
+  .search-bar-m .search {
+    max-inline-size: 34rem;
+    margin-inline: auto;
+  }
+  /* Floating WhatsApp button (desktop & tablet; mobile uses bottom action-bar) */
+  .wa-fab {
+    display: none;
+  }
+  @media (min-width: 768px) {
+    .wa-fab {
+      position: fixed;
+      inset-block-end: 1.5rem;
+      inset-inline-end: 1.5rem;
+      z-index: 48;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.55rem 1.1rem 0.55rem 0.65rem;
+      border-radius: var(--radius-pill);
+      background: var(--color-whatsapp);
+      color: #fff;
+      font-weight: 650;
+      font-size: 0.92rem;
+      text-decoration: none;
+      box-shadow:
+        0 12px 28px rgb(11 110 74 / 0.34),
+        0 2px 6px rgb(0 0 0 / 0.12);
+      transition:
+        transform var(--dur) var(--ease-out),
+        background-color var(--dur-fast),
+        box-shadow var(--dur);
+    }
+    .wa-fab__icon {
+      display: grid;
+      place-items: center;
+      inline-size: 34px;
+      block-size: 34px;
+      border-radius: 50%;
+      background: rgb(255 255 255 / 0.16);
+      flex: none;
+    }
+    .wa-fab__icon .icon {
+      inline-size: 1.25rem;
+      block-size: 1.25rem;
+    }
+    @media (hover: hover) {
+      .wa-fab:hover {
+        background: #08583b;
+        transform: translateY(-2px);
+        box-shadow:
+          0 16px 34px rgb(11 110 74 / 0.4),
+          0 4px 10px rgb(0 0 0 / 0.14);
+      }
+    }
+    .wa-fab:active {
+      transform: scale(0.97);
+    }
+  }
+  /* Mobile action bar: Call · WhatsApp · Order list */
+  .action-bar {
+    position: fixed;
+    inset-inline: 0;
+    inset-block-end: 0;
+    z-index: 45;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-2);
+    padding: var(--space-2) var(--space-3) calc(var(--space-2) + env(safe-area-inset-bottom));
+    background: var(--glass-bg-bar);
+    -webkit-backdrop-filter: var(--glass-blur);
+    backdrop-filter: var(--glass-blur);
+    border-block-start: 1px solid rgb(0 0 0 / 0.08);
+    transition: transform 320ms var(--ease-out);
+  }
+  .action-bar.is-hidden {
+    transform: translateY(101%);
+  }
+  @media (min-width: 768px) {
+    .action-bar {
+      display: none;
+    }
+  }
+  .action-bar .btn {
+    min-inline-size: 0;
+    padding-inline: var(--space-2);
+    font-size: 0.92rem;
+    position: relative;
+  }
+  .action-bar .badge-count {
+    inset-block-start: -4px;
+    inset-inline-end: 6px;
+  }
+}

@@ -1,0 +1,45 @@
+<footer class="site-footer">
+<div class="container">
+<div class="footer__grid">
+<div class="footer__brand">
+<img src="/assets/img/brand/uccl-logo.png" width="160" height="56" alt="Uganda Crop Care Limited" loading="lazy" decoding="async">
+<p class="footer__tag">{{site.tagline}}</p>
+<address>{{site.address.street}}<br>{{site.address.locality}}, {{site.address.country}}</address>
+</div>
+<div>
+<h2>Contact</h2>
+<ul class="footer__list">
+<li><a href="{{x.tel}}">{{x.phone}}</a></li>
+<li><a href="{{x.wa}}" data-wa-context="footer">WhatsApp us</a></li>
+<li><a href="mailto:{{site.email.primary}}">{{site.email.primary}}</a></li>
+<li>{{{html.hours}}}</li>
+</ul>
+</div>
+<div>
+<h2>Products</h2>
+<ul class="footer__list">{{{html.footer_cats}}}</ul>
+</div>
+<div>
+<h2>Shop by crop</h2>
+<ul class="footer__list">{{{html.footer_crops}}}</ul>
+</div>
+<div>
+<h2>Company</h2>
+<ul class="footer__list">
+<li><a href="/about/">About us</a></li>
+<li><a href="/services/">Services</a></li>
+<li><a href="/dealers/">Find a dealer</a></li>
+<li><a href="/safety/">Safety &amp; labels</a></li>
+<li><a href="/news/">News &amp; farm tips</a></li>
+<li><a href="/contact/">Contact</a></li>
+<li><a href="{{site.social.facebook}}" rel="noopener">Follow us on Facebook</a></li>
+<li><a href="{{site.social.x}}" rel="noopener">Follow us on X</a></li>
+</ul>
+</div>
+</div>
+<div class="footer__bottom">
+<p>© {{x.year}} {{site.legal_name}}. All rights reserved.</p>
+<ul><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li><li>Website by <a href="https://blactec.ug" rel="noopener">BlacTec</a></li></ul>
+</div>
+</div>
+</footer>

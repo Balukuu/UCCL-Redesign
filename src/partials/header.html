@@ -1,0 +1,35 @@
+<header class="site-header">
+<div class="container">
+<div class="site-header__bar">
+<a class="brand" href="/">
+<picture><source srcset="/assets/img/brand/uccl-emblem.webp" type="image/webp"><img class="brand__mark" src="/assets/img/brand/uccl-emblem.png" width="36" height="42" alt=""></picture>
+<span class="brand__name">Uganda Crop Care<small>Better Harvests, Stronger Communities</small></span><span class="visually-hidden"> – home</span>
+</a>
+<nav class="nav" aria-label="Primary">
+<ul class="nav__list">
+<li class="nav__item"><a class="nav__link" href="/products/">Products</a><button class="icon-btn nav__toggle js-only" type="button" aria-expanded="false" aria-controls="mega" data-mega-toggle aria-label="Show product categories"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-chev-down"/></svg></button><div class="mega js-only" id="mega" hidden><div class="container">{{{html.mega}}}</div></div></li>
+<li><a class="nav__link" href="/crops/">Crops</a></li>
+<li><a class="nav__link" href="/safety/">Safety &amp; labels</a></li>
+<li><a class="nav__link" href="/services/">Services</a></li>
+<li><a class="nav__link" href="/dealers/">Dealers</a></li>
+<li><a class="nav__link" href="/about/">About</a></li>
+</ul>
+</nav>
+<div class="site-header__tools">
+<button class="icon-btn search-toggle js-only" type="button" aria-expanded="false" aria-controls="search-bar-m" data-search-toggle aria-label="Search products"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-search"/></svg></button>
+<a class="icon-btn" href="/order/" data-open-order data-order-label aria-label="Order list"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-bag"/></svg><span class="badge-count" data-order-count hidden>0</span></a>
+<a class="btn btn--lime btn--sm site-header__cta" href="/contact/"><span class="cta-label">Contact Now</span><span class="btn__circle" aria-hidden="true"><svg class="icon"><use href="#i-arrow-right"/></svg></span></a>
+<button class="icon-btn menu-btn js-only" type="button" data-open-nav aria-label="Open menu"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg></button>
+</div>
+</div>
+<div class="search-bar-m js-only" id="search-bar-m" hidden>
+<form class="search search__form" role="search" aria-label="Search the site" action="/products/" method="get" id="hs-m" data-search>
+<label class="visually-hidden" for="hs-m-q">Search products</label>
+<svg class="search__icon" aria-hidden="true" focusable="false"><use href="#i-search"/></svg>
+<input class="search__input" id="hs-m-q" type="search" name="q" placeholder="Search crop, disease or product" autocomplete="off" enterkeyhint="search" role="combobox" aria-expanded="false" aria-controls="hs-m-list" aria-autocomplete="list">
+<div class="search__panel" hidden><ul class="search__list" id="hs-m-list" role="listbox" aria-label="Product suggestions"></ul><a class="search__all" href="/products/" hidden></a></div>
+</form>
+</div>
+<nav class="nojs-only nav-fallback" aria-label="Primary (JavaScript off)"><ul><li><a href="/products/">Products</a></li><li><a href="/crops/">Crops</a></li><li><a href="/safety/">Safety &amp; labels</a></li><li><a href="/services/">Services</a></li><li><a href="/dealers/">Dealers</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul></nav>
+</div>
+</header>

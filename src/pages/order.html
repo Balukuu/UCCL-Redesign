@@ -1,0 +1,44 @@
+<!--meta {"path":"/order/","title":"Your Order List | Uganda Crop Care","description":"Review your order list and send it to Uganda Crop Care as a quote request or on WhatsApp. Our team confirms price, availability and payment.","crumbs":[["Order list",null]],"noindex":true,"og":"og-default","bodyClass":"page--order"} -->
+<div class="page-head"><div class="container">{{{breadcrumb}}}<h1>Your order list</h1><p>Check your products, then send your list to us. We confirm price, availability and payment.</p></div></div>
+<div class="container section--tight" data-order-page>
+<noscript><div class="alert alert--info"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-info"/></svg><div><span class="alert__title">Your order list needs JavaScript</span>You can still order: call <a href="{{x.tel}}">{{x.phone}}</a> or <a href="{{x.wa}}">message us on WhatsApp</a> with the products and quantities you need.</div></div></noscript>
+<div class="empty" id="order-empty" hidden>
+<svg class="icon" aria-hidden="true" focusable="false"><use href="#i-bag"/></svg>
+<p><strong>Your order list is empty</strong></p>
+<p class="muted">Add products from the catalogue, then come back here to send your list.</p>
+<a class="btn" href="/products/">Browse products</a>
+</div>
+<div id="order-result" hidden></div>
+<form class="split split--wide-start" id="order-form" novalidate hidden>
+<div class="alert alert--error form-span" data-error-summary role="alert" tabindex="-1" hidden></div>
+<section class="stack" aria-labelledby="lines-h">
+<h2 id="lines-h" class="section__title">Products</h2>
+<ul class="stack" id="order-lines" role="list" data-label="Order list"></ul>
+<p><button class="btn btn--ghost btn--sm" type="button" data-clear-order>Clear list</button></p>
+</section>
+<section class="stack form-card" aria-labelledby="send-h">
+<h2 id="send-h">Send your order</h2>
+<fieldset class="fieldset" data-required-group>
+<legend>How would you like to receive it?</legend>
+<label class="choice"><input type="radio" name="fulfilment" id="ful-shop" value="shop" data-label="Collect at the Kampala shop" checked><span class="choice__text">Collect at the Kampala shop</span></label>
+<label class="choice"><input type="radio" name="fulfilment" id="ful-dealer" value="dealer" data-label="Collect at a dealer"><span class="choice__text">Collect at a dealer</span></label>
+<label class="choice"><input type="radio" name="fulfilment" id="ful-delivery" value="delivery" data-label="Delivery"><span class="choice__text">Delivery</span></label>
+</fieldset>
+<div class="field"><label class="field__label" for="o-name">Your name</label><input type="text" class="input" id="o-name" name="name" required autocomplete="name"><p class="field__error" id="o-name-err"></p></div>
+<div class="form__row form__row--2">
+<div class="field"><label class="field__label" for="o-phone">Phone <span class="field__opt">(WhatsApp if possible)</span></label><input class="input" id="o-phone" name="phone" type="tel" inputmode="tel" required autocomplete="tel" placeholder="0772 123456"><p class="field__error" id="o-phone-err"></p></div>
+<div class="field"><label class="field__label" for="o-district">District</label><input type="text" class="input" id="o-district" name="district" required autocomplete="address-level2"><p class="field__error" id="o-district-err"></p></div>
+</div>
+<div class="field"><label class="field__label" for="o-email">Email <span class="field__opt">(optional)</span></label><input class="input" id="o-email" name="email" type="email" autocomplete="email"><p class="field__error" id="o-email-err"></p></div>
+<div class="field"><label class="field__label" for="o-notes">Notes <span class="field__opt">(optional)</span></label><textarea class="textarea" id="o-notes" name="notes" rows="3" placeholder="Pack sizes, delivery place, or anything else"></textarea></div>
+<div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+<div class="field"><label class="choice"><input type="checkbox" name="consent" id="o-consent" required data-label="Consent"><span class="choice__text">I agree that Uganda Crop Care may use these details to prepare my quote. <a href="/privacy/">Read the privacy notice</a>.</span></label><p class="field__error" id="o-consent-err"></p></div>
+<p class="alert alert--info" id="pay-note" role="note"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-info"/></svg><span>Send your order and our team will confirm price and payment.</span></p>
+<div class="stack">
+<button class="btn btn--whatsapp btn--block" type="button" id="send-whatsapp"><svg class="icon icon--xs" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg> Send on WhatsApp</button>
+<button class="btn btn--block" type="submit" id="send-quote">Send quote request</button>
+</div>
+<p class="muted" data-form-status role="status" aria-live="polite"></p>
+</section>
+</form>
+</div>

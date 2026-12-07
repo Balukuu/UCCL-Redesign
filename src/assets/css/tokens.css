@@ -1,0 +1,74 @@
+/* Design tokens. Brand greens sampled from the UCCL logo (#009038). Text on gold is always primary-900. */
+@layer tokens {
+  :root {
+    /* Colour: brand */
+    --color-primary-900: #0d3a21;
+    --color-primary-800: #114729;
+    --color-primary-700: #0a7a33;
+    --color-primary-500: #009038;
+    --color-lime: #7bc943;
+    --color-lime-hover: #6ab933;
+    --color-secondary-300: #a7d77a;
+    --color-accent-400: #f4c430;
+    --color-accent-600: #c99700;
+    /* Colour: neutral and semantic */
+    --color-ink: #17201b;
+    --color-ink-muted: #4a574f;
+    --color-line: #dfe6e1;
+    --color-ui-border: #84948a;
+    --color-surface: #ffffff;
+    --color-surface-alt: #f4f7f5;
+    --color-tint: #e8f3ec;
+    --color-success: #1f7a3d;
+    --color-warning: #8a5200;
+    --color-danger: #b3261e;
+    --color-info: #1d5fa8;
+    --color-whatsapp: #0b6e4a;
+    --color-focus: #1d5fa8;
+    /* Typography: system stack (optical sizing and tracking tables come with the platform) */
+    --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    --step--1: clamp(0.83rem, 0.8rem + 0.15vw, 0.9rem);
+    --step-0: clamp(1rem, 0.96rem + 0.2vw, 1.1rem);
+    --step-1: clamp(1.2rem, 1.12rem + 0.4vw, 1.4rem);
+    --step-2: clamp(1.44rem, 1.3rem + 0.7vw, 1.8rem);
+    --step-3: clamp(1.73rem, 1.5rem + 1.15vw, 2.4rem);
+    --step-4: clamp(2.07rem, 1.7rem + 1.85vw, 3.1rem);
+    --step-5: clamp(2.4rem, 1.8rem + 3vw, 4rem);
+    /* Space (4-pt scale) */
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-6: 1.5rem;
+    --space-8: 2rem;
+    --space-12: 3rem;
+    --space-16: 4rem;
+    --space-24: 6rem;
+    /* Shape and elevation (inner radius = outer - padding) */
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-inner: 12px;
+    --radius-lg: 16px;
+    --radius-card: 20px;
+    --radius-xl: 24px;
+    --radius-pill: 999px;
+    --shadow-1: 0 1px 2px rgb(0 0 0 / 0.06), 0 1px 3px rgb(0 0 0 / 0.08);
+    --shadow-2: 0 4px 12px rgb(0 0 0 / 0.1);
+    --shadow-3: 0 18px 48px rgb(13 58 33 / 0.18), 0 2px 8px rgb(0 0 0 / 0.06);
+    /* Layout */
+    --container: 1200px;
+    --header-h: 72px;
+    --action-bar-h: 60px;
+    --tap: 44px;
+    /* Materials */
+    --glass-bg: rgb(255 255 255 / 0.92);
+    --glass-bg-bar: rgb(255 255 255 / 0.95);
+    --glass-blur: saturate(180%) blur(20px);
+    --scrim: rgb(13 30 20 / 0.45);
+    /* Motion */
+    --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    --ease-in: cubic-bezier(0.64, 0, 0.78, 0);
+    --dur-fast: 120ms;
+    --dur: 220ms;
+  }
+}

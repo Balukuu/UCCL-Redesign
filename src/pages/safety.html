@@ -1,0 +1,108 @@
+<!--meta {"path":"/safety/","title":"Safety, Labels & SDS for Crop Products | Uganda Crop Care","description":"Read product labels and safety data sheets, learn safe storage and disposal, and what to do after a poisoning. Buy genuine products from Uganda Crop Care.","crumbs":[["Safety & labels",null]],"og":"og-safety","bodyClass":"page--safety"} -->
+<section class="crops-hero-wrap" aria-labelledby="safety-h">
+<div class="container">
+<div class="safety-hero on-dark">
+<div class="safety-hero__copy">
+{{{breadcrumb}}}
+<h1 id="safety-h">Safety and labels</h1>
+<p>The product label is the legal reference. Read it every time before you buy, mix, spray, store, or dispose of any crop protection product.</p>
+<div class="crop-hero__actions">
+<a class="btn btn--lime" href="#lib-h"><span>Find a Label or SDS</span><span class="btn__circle" aria-hidden="true"><svg class="icon"><use href="#i-arrow-right"/></svg></span></a>
+<a class="btn btn--glass" href="#aid-h">Poisoning First Aid</a>
+</div>
+</div>
+<div class="safety-hero__notice">
+<div class="safety-hero__notice-head">
+<span class="safety-hero__notice-icon" aria-hidden="true"><svg class="icon"><use href="#i-alert"/></svg></span>
+<h2 id="read-h">Always read the label</h2>
+</div>
+<p>{{{html.safe_use}}}</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section section--tight" aria-labelledby="lib-h">
+<div class="container">
+<div class="doc-library" data-filter-list="docs">
+<div class="doc-library__head">
+<div class="stack">
+<h2 id="lib-h">Label and safety data sheet library</h2>
+<p class="muted">{{html.docs_online}} of {{x.product_count}} products have documents online. For any other product, press <strong>Request</strong> and our team will send the document.</p>
+</div>
+<div class="doc-library__search js-only">
+<label class="visually-hidden" for="doc-q">Search by product name or active ingredient</label>
+<svg class="doc-library__search-icon" aria-hidden="true" focusable="false"><use href="#i-search"/></svg>
+<input class="input doc-library__input" id="doc-q" type="search" data-filter-input autocomplete="off" placeholder="Search product or active ingredient (e.g. Roundup)…">
+</div>
+</div>
+<p class="muted doc-library__count" data-filter-count aria-hidden="true"></p>
+<div class="table-wrap"><table class="doc-table">
+<thead><tr><th scope="col">Product</th><th scope="col">Label</th><th scope="col">Safety data sheet</th></tr></thead>
+<tbody>{{{html.safety_rows}}}</tbody>
+</table></div>
+<div class="empty mt-4" data-filter-empty hidden><p><strong>No products match that search.</strong></p><p class="muted">Check the spelling, or <a href="/contact/">ask us</a> for a document.</p></div>
+</div>
+</div>
+</section>
+
+<section class="section section--alt" aria-labelledby="use-h">
+<div class="container">
+<div class="section__head">
+<h2 id="use-h">Safe use, storage and disposal</h2>
+<p>Essential precautions to protect yourself, your family, your livestock, and Uganda’s water sources.</p>
+</div>
+<!-- TODO(content): UCCL / MAAIF compliance review of this guidance before launch -->
+<div class="safety-grid">
+<div class="safety-grid__guides">
+<article class="safety-card">
+<div class="safety-card__head">
+<span class="safety-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-shield"/></svg></span>
+<h3>Before and while you use a product</h3>
+</div>
+<ul class="safety-checklist" role="list">
+<li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>Read the label. Follow the exact rate, timing and crop it gives.</span></li>
+<li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>Wear the protective equipment the label recommends, such as gloves, boots, overalls and a face mask.</span></li>
+<li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>Do not eat, drink or smoke while you mix or spray. Wash your hands and face afterwards.</span></li>
+<li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>Keep children, animals and food away from the area while you work.</span></li>
+</ul>
+</article>
+<article class="safety-card">
+<div class="safety-card__head">
+<span class="safety-card__icon safety-card__icon--forest" aria-hidden="true"><svg class="icon"><use href="#i-drop"/></svg></span>
+<h3>Storage and empty containers</h3>
+</div>
+<ul class="safety-checklist" role="list">
+<li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>Keep products in their original, closed containers with the label on.</span></li>
+<li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>Store them locked away, out of reach of children and away from food and animal feed.</span></li>
+<li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>Do not reuse empty containers. Rinse and dispose of them the way the label says.</span></li>
+<li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>Never pour leftovers into streams, wells or drains.</span></li>
+</ul>
+</article>
+</div>
+<div class="safety-grid__aside">
+<section class="emergency-card" aria-labelledby="aid-h">
+<div class="emergency-card__head">
+<span class="emergency-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-alert"/></svg></span>
+<div>
+<p class="emergency-card__eyebrow">Emergency first aid</p>
+<h3 id="aid-h">If someone is poisoned</h3>
+</div>
+</div>
+<p class="emergency-card__text">{{{html.first_aid}}}</p>
+<a class="btn btn--danger" href="{{x.tel}}"><svg class="icon icon--xs" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg> Call UCCL {{x.phone}}</a>
+</section>
+<section class="restricted-card on-dark" aria-labelledby="res-h">
+<div class="restricted-card__head">
+<span class="restricted-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-book"/></svg></span>
+<h3 id="res-h">Restricted-use products</h3>
+</div>
+<p>Some products are sold to trained and certified users only. If a product page says so, speak with our compliance team before you buy.</p>
+<a class="btn btn--lime btn--sm" href="/contact/"><span>Contact Our Team</span><span class="btn__circle" aria-hidden="true"><svg class="icon"><use href="#i-arrow-right"/></svg></span></a>
+</section>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section" aria-label="Buy genuine products"><div class="container">{{{html.anticounterfeit}}}</div></section>

@@ -1,0 +1,45 @@
+<!--meta {"path":"/products/","title":"Crop Protection Products Catalogue | Uganda Crop Care","description":"Search 110+ fungicides, herbicides, insecticides, fertilisers and seeds. Filter by crop, problem or active ingredient, then order from Uganda Crop Care.","crumbs":[["Products",null]],"og":"og-products","bodyClass":"page--catalogue"} -->
+<div class="page-head">
+<div class="container">
+{{{breadcrumb}}}
+<h1>Find the right product</h1>
+<p>Search by crop, problem, active ingredient or product name.</p>
+<form class="catalogue-search mt-4 js-only" role="search" aria-label="Search the catalogue" action="/products/" method="get">
+<label class="visually-hidden" for="catalogue-q">Search the catalogue</label>
+<svg class="search__icon" aria-hidden="true" focusable="false"><use href="#i-search"/></svg>
+<input class="search__input" id="catalogue-q" type="search" name="q" placeholder="Try “rust”, “coffee”, “glyphosate” or “DK 777”" autocomplete="off" enterkeyhint="search">
+</form>
+</div>
+</div>
+<div class="container catalogue" data-catalogue>
+<aside class="catalogue__side" id="facets-side" aria-label="Filters">{{{html.facets}}}</aside>
+<div class="stack">
+<div class="toolbar">
+<p class="toolbar__count" id="result-count">{{total}} products</p>
+<div class="toolbar__tools">
+<button class="btn btn--secondary btn--sm toolbar__filter js-only" type="button" data-open-filters><svg class="icon icon--xs" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg> Filters</button>
+<label class="visually-hidden" for="sort">Sort products</label>
+<select class="select js-only" id="sort"><option value="az">A to Z</option><option value="category">Category</option><option value="relevance">Best match</option></select>
+</div>
+</div>
+<div class="active-filters" id="active-filters"></div>
+<p class="nojs-note nojs-only">Search and filters need JavaScript. You can still browse every product below, or choose <a href="/crops/">a crop</a> or <a href="/products/fungicides/">a category</a>.</p>
+<h2 class="visually-hidden">Products</h2>
+<div class="results" id="results">{{{html.catalogue_cards}}}</div>
+<div class="empty" id="empty" hidden>
+<svg class="icon" aria-hidden="true" focusable="false"><use href="#i-search"/></svg>
+<p><strong>No products match those filters.</strong></p>
+<p class="muted">Try removing a filter, or search for a crop or disease. If you cannot find it, ask us. We may stock it.</p>
+<div class="cluster"><button class="btn btn--secondary btn--sm" type="button" data-clear-filters>Clear all filters</button><a class="btn btn--whatsapp btn--sm" href="{{x.wa}}" data-wa-context="catalogue-empty">Ask on WhatsApp</a></div>
+</div>
+</div>
+</div>
+<dialog class="sheet sheet--bottom js-only" id="filters-sheet" aria-labelledby="filters-title">
+<div class="sheet__scrim" data-sheet-close></div>
+<div class="sheet__panel">
+<div class="sheet__grab"></div>
+<div class="sheet__head"><h2 class="sheet__title" id="filters-title">Filters</h2><button class="icon-btn" type="button" data-sheet-close aria-label="Close filters"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"/></svg></button></div>
+<div class="sheet__body" id="filters-slot"></div>
+<div class="sheet__foot"><button class="btn" type="button" data-sheet-close>Show results</button></div>
+</div>
+</dialog>

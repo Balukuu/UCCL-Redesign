@@ -1,0 +1,7 @@
+dist
+node_modules
+src/assets/vendor
+src/sw.js
+src/pages
+src/partials
+src/templates

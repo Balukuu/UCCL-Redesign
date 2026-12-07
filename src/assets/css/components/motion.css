@@ -1,0 +1,195 @@
+@layer components {
+  /* ===== Cross-document View Transitions & Scroll Progress Bar ===== */
+  @media (prefers-reduced-motion: no-preference) {
+    @view-transition {
+      navigation: auto;
+    }
+    .site-header::after {
+      content: '';
+      position: absolute;
+      inset-inline: 0;
+      inset-block-end: 0;
+      block-size: 2.5px;
+      background: var(--color-lime);
+      transform-origin: left center;
+      transform: scaleX(0);
+      pointer-events: none;
+    }
+    @supports (animation-timeline: scroll()) {
+      .site-header::after {
+        animation: scroll-progress linear both;
+        animation-timeline: scroll(root);
+      }
+    }
+  }
+  @keyframes scroll-progress {
+    from {
+      transform: scaleX(0);
+    }
+    to {
+      transform: scaleX(1);
+    }
+  }
+
+  /* ===== Dynamic Hero Slideshow + Ken Burns Motion ===== */
+  .hero__slides {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    overflow: hidden;
+  }
+  .hero__slides .hero__bg {
+    opacity: 0;
+    transform: scale(1.06);
+    transition: opacity 900ms var(--ease-out);
+    will-change: opacity, transform;
+  }
+  .hero__slides .hero__bg.is-active {
+    opacity: 1;
+    transform: scale(1);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .hero__slides .hero__bg.is-active {
+      animation: hero-kenburns 9s ease-out forwards;
+    }
+    .hero.is-paused .hero__slides .hero__bg.is-active {
+      animation-play-state: paused;
+    }
+    .hero__copy h1 {
+      animation: hero-rise 420ms var(--ease-out) both;
+    }
+    .hero__copy .hero__lead {
+      animation: hero-rise 420ms var(--ease-out) 45ms both;
+    }
+    .hero__copy .hero__actions {
+      animation: hero-rise 420ms var(--ease-out) 90ms both;
+    }
+    .hero__bento .hero-stat {
+      animation: hero-rise 440ms var(--ease-out) 120ms both;
+    }
+    .hero__bento .hero-photo {
+      animation: hero-rise 440ms var(--ease-out) 160ms both;
+    }
+  }
+  @keyframes hero-kenburns {
+    from {
+      transform: scale(1.07);
+    }
+    to {
+      transform: scale(1);
+    }
+  }
+  @keyframes hero-rise {
+    from {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Hero slideshow controls (top-right inside hero) */
+  .hero__controls {
+    position: absolute;
+    inset-block-start: clamp(0.9rem, 2vw, 1.4rem);
+    inset-inline-end: clamp(0.9rem, 2vw, 1.4rem);
+    z-index: 4;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.3rem 0.45rem 0.3rem 0.65rem;
+    border-radius: var(--radius-pill);
+    background: rgb(11 52 29 / 0.72);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgb(255 255 255 / 0.18);
+  }
+  .hero__dots {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+  }
+  .hero__dot {
+    inline-size: 8px;
+    block-size: 8px;
+    padding: 0;
+    border: 0;
+    border-radius: var(--radius-pill);
+    background: rgb(255 255 255 / 0.42);
+    cursor: pointer;
+    transition:
+      inline-size 320ms var(--ease-out),
+      background-color 220ms;
+  }
+  .hero__dot.is-active {
+    inline-size: 26px;
+    background: var(--color-lime);
+  }
+  .hero__pause {
+    display: grid;
+    place-items: center;
+    inline-size: 28px;
+    block-size: 28px;
+    border-radius: 50%;
+    border: 1px solid rgb(255 255 255 / 0.25);
+    background: rgb(255 255 255 / 0.1);
+    color: #fff;
+    cursor: pointer;
+    transition: background-color var(--dur-fast);
+  }
+  .hero__pause .icon {
+    inline-size: 0.85rem;
+    block-size: 0.85rem;
+  }
+  @media (hover: hover) {
+    .hero__pause:hover {
+      background: rgb(255 255 255 / 0.24);
+    }
+  }
+
+  /* ===== Sitewide Scroll Reveal (compositor-only opacity + transform) ===== */
+  @media (prefers-reduced-motion: no-preference) {
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(20px);
+      transition:
+        opacity 560ms var(--ease-out),
+        transform 560ms var(--ease-out);
+      transition-delay: var(--reveal-delay, 0ms);
+    }
+    [data-reveal].is-revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    /* Smooth FAQ body entrance */
+    .faq-accordion details[open] .faq-accordion__body {
+      animation: faq-open 280ms var(--ease-out) both;
+    }
+    /* Floating WhatsApp subtle entrance */
+    .wa-fab {
+      animation: fab-in 500ms var(--ease-out) 350ms both;
+    }
+  }
+  @keyframes faq-open {
+    from {
+      opacity: 0;
+      transform: translateY(-6px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes fab-in {
+    from {
+      opacity: 0;
+      transform: translateY(14px) scale(0.92);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+}

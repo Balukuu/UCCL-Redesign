@@ -1,0 +1,31 @@
+<section class="crops-hero-wrap" aria-labelledby="crop-h">
+<div class="container">
+<div class="crop-hero on-dark">
+<div class="crop-hero__copy">
+{{{breadcrumb}}}
+<h1 id="crop-h">Crop protection for {{crop.phrase}}</h1>
+<p>{{crop.intro}}</p>
+<div class="crop-hero__actions">
+<a class="btn btn--lime" href="/products/?crop={{crop.slug}}"><span>See all {{crop.count}} products</span><span class="btn__circle" aria-hidden="true"><svg class="icon"><use href="#i-arrow-right"/></svg></span></a>
+<a class="btn btn--glass" href="{{x.wa}}" data-wa-context="crop">Ask an agronomist</a>
+</div>
+</div>
+<div class="crop-hero__media">
+<img src="/assets/img/crops/{{crop.slug}}.webp" width="480" height="360" alt="{{crop.label}} crop in Uganda" fetchpriority="high" decoding="async">
+</div>
+</div>
+</div>
+</section>
+<div class="container crop-body">
+{{{ch.jump}}}
+{{{ch.tips}}}
+{{{ch.groups}}}
+{{{ch.others}}}
+<div class="crops-cta on-dark">
+<div class="stack">
+<h2>Need a spray programme for {{crop.phrase}}?</h2>
+<p>Speak with our Kampala agronomy team for tailored rates, resistance rotation, and verified stockists near your farm.</p>
+</div>
+<a class="btn btn--lime" href="/services/#book"><span>Book a Farm Visit</span><span class="btn__circle" aria-hidden="true"><svg class="icon"><use href="#i-arrow-right"/></svg></span></a>
+</div>
+</div>

@@ -1,0 +1,184 @@
+@layer base {
+  html {
+    scroll-padding-block-start: calc(var(--header-h) + var(--space-4));
+    scrollbar-gutter: stable;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+  html.has-sheet {
+    overflow: hidden;
+  }
+  body {
+    font-family: var(--font-sans);
+    font-size: var(--step-0);
+    line-height: 1.55;
+    color: var(--color-ink);
+    background: var(--color-surface);
+    font-optical-sizing: auto;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+  /* Tracking and leading change with size: tight on display type, open on small text */
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-weight: 700;
+    color: var(--color-primary-900);
+    text-wrap: balance;
+  }
+  h1,
+  .h1 {
+    font-size: var(--step-4);
+    line-height: 1.06;
+    letter-spacing: -0.03em;
+  }
+  h2,
+  .h2 {
+    font-size: var(--step-3);
+    line-height: 1.12;
+    letter-spacing: -0.022em;
+  }
+  h3,
+  .h3 {
+    font-size: var(--step-2);
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+  }
+  h4,
+  .h4 {
+    font-size: var(--step-1);
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+  }
+  .h1,
+  .h2,
+  .h3,
+  .h4 {
+    font-weight: 700;
+    color: var(--color-primary-900);
+  }
+  small,
+  .text-small {
+    font-size: var(--step--1);
+    letter-spacing: 0.005em;
+  }
+  p,
+  li,
+  dd {
+    max-inline-size: 70ch;
+    text-wrap: pretty;
+  }
+  strong,
+  b {
+    font-weight: 650;
+  }
+  a {
+    text-underline-offset: 0.18em;
+    text-decoration-thickness: 0.08em;
+  }
+  a:not([class]) {
+    color: var(--color-primary-700);
+  }
+  a:not([class]):hover {
+    color: var(--color-primary-900);
+  }
+  ::selection {
+    background: var(--color-secondary-300);
+    color: var(--color-primary-900);
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  .on-dark :focus-visible {
+    outline-color: var(--color-accent-400);
+  }
+  main:focus {
+    outline: none;
+  }
+  hr {
+    border: 0;
+    border-block-start: 1px solid var(--color-line);
+  }
+  dl {
+    margin: 0;
+  }
+  address,
+  em,
+  i,
+  cite {
+    font-style: normal;
+  }
+  code,
+  kbd,
+  samp {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.9em;
+  }
+  time,
+  table,
+  th,
+  td,
+  a[href^='tel:'],
+  .hero-stat__num,
+  .about-stat__num,
+  .trust__num,
+  .badge-count,
+  .crop-card__count {
+    font-variant-numeric: tabular-nums;
+  }
+  [aria-busy='true'] {
+    opacity: 0.65;
+    cursor: progress;
+    transition: opacity var(--dur-fast);
+  }
+  table {
+    inline-size: 100%;
+  }
+  th,
+  td {
+    text-align: start;
+    padding: var(--space-2) var(--space-3);
+    vertical-align: top;
+  }
+
+  /* Reduced motion keeps meaning (opacity, colour) and drops movement */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+  /* Translucent materials become frosted solids */
+  @media (prefers-reduced-transparency: reduce) {
+    :root {
+      --glass-bg: #ffffff;
+      --glass-bg-bar: #ffffff;
+      --glass-blur: none;
+      --scrim: rgb(13 30 20 / 0.7);
+    }
+  }
+  @media (prefers-contrast: more) {
+    :root {
+      --glass-bg: #ffffff;
+      --glass-bg-bar: #ffffff;
+      --glass-blur: none;
+      --color-line: #7a8a80;
+      --color-ink-muted: #3d4a43;
+    }
+  }
+  @media (forced-colors: active) {
+    :focus-visible {
+      outline-color: Highlight;
+    }
+  }
+}

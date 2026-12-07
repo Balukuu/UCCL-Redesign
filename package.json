@@ -1,0 +1,24 @@
+{
+  "name": "uccl-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Uganda Crop Care Limited: static, data-driven website. Zero runtime dependencies.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "check": "node tools/check.mjs",
+    "serve": "node tools/serve.mjs",
+    "start": "node tools/build.mjs && node tools/serve.mjs",
+    "lint": "eslint src tools --ext .js,.mjs && stylelint \"src/assets/css/**/*.css\" && prettier --check .",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "prettier": "^3.3.0",
+    "stylelint": "^16.0.0",
+    "stylelint-config-standard": "^36.0.0"
+  }
+}

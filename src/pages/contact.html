@@ -1,0 +1,76 @@
+<!--meta {"path":"/contact/","title":"Contact Uganda Crop Care | Kampala, Uganda","description":"Call, WhatsApp or write to Uganda Crop Care in Industrial Area, Kampala. Ask about products, prices, labels, training or farm visits. Open Mon to Sat.","crumbs":[["Contact",null]],"og":"og-default","bodyClass":"page--contact"} -->
+<section class="crops-hero-wrap" aria-labelledby="contact-h">
+<div class="container">
+<div class="crops-hero on-dark">
+<div class="crops-hero__copy">
+{{{breadcrumb}}}
+<h1 id="contact-h">Contact us</h1>
+<p>Call, message us on WhatsApp, or send a note. Our Kampala sales and agronomy team is ready to help with product advice, quotes, labels, and farm visits.</p>
+</div>
+<div class="crops-hero__aside">
+<div class="crop-hero__actions">
+<a class="btn btn--lime" href="{{x.wa}}" data-wa-context="contact"><span>WhatsApp Us</span><span class="btn__circle" aria-hidden="true"><svg class="icon"><use href="#i-arrow-right"/></svg></span></a>
+<a class="btn btn--glass" href="{{x.tel}}">{{x.phone}}</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section section--tight" aria-label="Direct contact channels">
+<div class="container">
+<div class="contact-channels">
+<a class="contact-channel" href="{{x.tel}}">
+<span class="contact-channel__icon" aria-hidden="true"><svg class="icon"><use href="#i-phone"/></svg></span>
+<span class="contact-channel__label">Call or WhatsApp</span>
+<span class="contact-channel__value">{{x.phone}}</span>
+<span class="contact-channel__sub">Primary sales &amp; agronomy desk</span>
+</a>
+<a class="contact-channel" href="mailto:{{site.email.primary}}">
+<span class="contact-channel__icon contact-channel__icon--forest" aria-hidden="true"><svg class="icon"><use href="#i-mail"/></svg></span>
+<span class="contact-channel__label">Email us</span>
+<span class="contact-channel__value">{{site.email.primary}}</span>
+<span class="contact-channel__sub">Quotes, product labels &amp; SDS requests</span>
+</a>
+<div class="contact-channel">
+<span class="contact-channel__icon" aria-hidden="true"><svg class="icon"><use href="#i-pin"/></svg></span>
+<span class="contact-channel__label">Visit Kampala depot</span>
+<span class="contact-channel__value">5th Street, Industrial Area</span>
+<span class="contact-channel__sub">{{site.address.street}}, {{site.address.locality}}</span>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section section--alt" aria-labelledby="msg-h">
+<div class="container">
+<div class="contact-grid">
+<div class="contact-form-card">
+<div class="contact-form-card__head">
+<h2 id="msg-h">Send us a message</h2>
+<p class="muted">Tell us your crop, problem, or order enquiry. We use your details only to reply to you.</p>
+</div>
+<!-- @include partials/form-contact.html -->
+</div>
+<div class="contact-aside">
+<div class="contact-dark-card on-dark">
+<h2>Other contact numbers</h2>
+<ul class="contact-dark-list" role="list">{{{html.other_phones}}}</ul>
+<div class="contact-dark-hours">
+<svg class="icon" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg>
+<span>{{{html.hours}}}</span>
+</div>
+<div class="cluster">
+<a class="btn btn--lime btn--sm" href="/dealers/"><span>Find a Dealer</span><span class="btn__circle" aria-hidden="true"><svg class="icon"><use href="#i-arrow-right"/></svg></span></a>
+<a class="btn btn--glass btn--sm" href="/services/#book">Book a Farm Visit</a>
+</div>
+</div>
+<div class="map-box contact-map" data-map>
+<span class="contact-map__icon" aria-hidden="true"><svg class="icon"><use href="#i-pin"/></svg></span>
+<h2>Find us in Kampala</h2>
+{{#if x.has_coords}}<p class="muted">The map loads only when you ask, to keep this page fast.</p><button class="btn btn--lime btn--sm" type="button" data-map-load><span>Load Map</span><span class="btn__circle" aria-hidden="true"><svg class="icon"><use href="#i-arrow-right"/></svg></span></button>{{else}}<p class="muted">{{x.address_line}}</p><a class="btn btn--outline btn--sm" href="{{x.osm}}" rel="noopener">Open in OpenStreetMap</a>{{/if}}
+</div>
+</div>
+</div>
+</div>
+</section>

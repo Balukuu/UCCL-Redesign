@@ -1,0 +1,92 @@
+{
+  "legal_name": "Uganda Crop Care Limited",
+  "short_name": "UCCL",
+  "brand_name": "Uganda Crop Care",
+  "tagline": "Better Harvests, Stronger Communities.",
+  "url": "https://www.uccl.co.ug",
+  "address": {
+    "street": "Bata Compound, Plot 92/94, 5th Street, Industrial Area",
+    "locality": "Kampala",
+    "region": "Central Region",
+    "country": "Uganda",
+    "country_code": "UG",
+    "lat": null,
+    "lng": null
+  },
+  "phones": {
+    "primary": {
+      "display": "+256 742 333 474",
+      "e164": "+256742333474"
+    },
+    "others": [
+      {
+        "display": "+256 758 333 899",
+        "e164": "+256758333899",
+        "note": "Website · WhatsApp (Facebook page)"
+      },
+      {
+        "display": "+256 757 516 552",
+        "e164": "+256757516552",
+        "note": "Website"
+      },
+      {
+        "display": "+256 703 841 927",
+        "e164": "+256703841927",
+        "note": "Website"
+      },
+      {
+        "display": "+256 774 642 769",
+        "e164": "+256774642769",
+        "note": "Campaigns"
+      }
+    ],
+    "landline": {
+      "display": "+256 414 258 857",
+      "e164": "+256414258857"
+    }
+  },
+  "whatsapp": {
+    "display": "+256 742 333 474",
+    "e164": "256742333474"
+  },
+  "email": {
+    "primary": "info@uccl.co.ug",
+    "secondary": "ucclkampala@gmail.com"
+  },
+  "hours": [
+    {
+      "days": "Mon–Fri",
+      "opens": "07:30",
+      "closes": "17:00",
+      "schema_days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]
+    },
+    {
+      "days": "Sat",
+      "opens": "07:30",
+      "closes": "12:00",
+      "schema_days": ["Saturday"]
+    }
+  ],
+  "hours_note": "Closed Sundays and public holidays",
+  "social": {
+    "facebook": "https://www.facebook.com/ucclsk",
+    "x": "https://x.com/UgandaCropCareL"
+  },
+  "partners": ["Bayer", "BASF", "Syngenta", "Chemtura", "Sumitomo", "DuPont", "Arysta", "Cheminova"],
+  "sectors": ["Sugar", "Tea", "Coffee", "Tobacco", "Cotton", "Horticulture", "Floriculture"],
+  "config": {
+    "FORM_ENDPOINT": "",
+    "PAYMENTS_ENABLED": false,
+    "SHOW_PRICES": false,
+    "ANALYTICS_PROVIDER": "none",
+    "ANALYTICS_DOMAIN": "www.uccl.co.ug",
+    "ANALYTICS_SCRIPT": "",
+    "ANALYTICS_INTEGRITY": "",
+    "GOOGLE_SITE_VERIFICATION": ""
+  },
+  "form_routes": {
+    "sales": "ucclkampala@gmail.com",
+    "enquiries": "info@uccl.co.ug",
+    "bookings": "info@uccl.co.ug"
+  }
+}

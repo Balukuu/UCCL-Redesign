@@ -1,0 +1,65 @@
+<!--meta {"path":"/styleguide.html","title":"Style guide | Uganda Crop Care","description":"Internal style guide for the Uganda Crop Care website: design tokens and every reusable component, rendered with the real stylesheet. Not for search engines.","noindex":true,"og":"og-default","bodyClass":"page--styleguide"} -->
+<div class="page-head"><div class="container"><h1>Style guide</h1><p>Internal reference. Every component below uses the production CSS. This page is <code>noindex</code> and is not in the sitemap.</p></div></div>
+<div class="container">
+
+<section class="sg-block" aria-labelledby="sg-colour"><h2 id="sg-colour">Colour tokens</h2>
+<div class="sg-swatches">
+<div class="sg-swatch sg-swatch--p900">primary-900 #0d3a21</div><div class="sg-swatch sg-swatch--p700">primary-700 #0a7a33</div><div class="sg-swatch sg-swatch--p500">primary-500 #009038</div>
+<div class="sg-swatch sg-swatch--s300">secondary-300 #a7d77a</div><div class="sg-swatch sg-swatch--a400">accent-400 #f4c430</div><div class="sg-swatch sg-swatch--a600">accent-600 #c99700</div>
+<div class="sg-swatch sg-swatch--ink">ink #17201b</div><div class="sg-swatch sg-swatch--muted">ink-muted #56635b</div><div class="sg-swatch sg-swatch--line">line #dfe6e1</div><div class="sg-swatch sg-swatch--alt">surface-alt #f4f8f3</div>
+<div class="sg-swatch sg-swatch--ok">success #1f7a3d</div><div class="sg-swatch sg-swatch--warn">warning #8a5200</div><div class="sg-swatch sg-swatch--danger">danger #b3261e</div><div class="sg-swatch sg-swatch--info">info #1d5fa8</div>
+</div><p class="muted mt-4">Text on gold is always primary-900. Contrast of every pair used is audited by <code>npm run check</code>.</p></section>
+
+<section class="sg-block" aria-labelledby="sg-type"><h2 id="sg-type">Typography</h2>
+<div class="stack"><p class="h1">Heading 1: tight tracking</p><p class="h2">Heading 2</p><p class="h3">Heading 3</p><p class="h4">Heading 4</p><p>Body text. System font stack, 1.55 line height, about 70 characters per line. Short sentences, plain words.</p><p class="text-small muted">Small text opens up slightly: positive tracking helps legibility at small sizes.</p><p><a href="#sg-type">An inline link</a> and <a class="link-arrow" href="#sg-type">an arrow link</a></p></div></section>
+
+<section class="sg-block" aria-labelledby="sg-btn"><h2 id="sg-btn">Buttons</h2>
+<div class="cluster"><a class="btn" href="#sg-btn">Primary</a><a class="btn btn--secondary" href="#sg-btn">Secondary</a><a class="btn btn--accent" href="#sg-btn">Accent</a><a class="btn btn--outline" href="#sg-btn">Outline</a><a class="btn btn--ghost" href="#sg-btn">Ghost</a><a class="btn btn--whatsapp" href="#sg-btn"><svg class="icon icon--xs" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg> WhatsApp</a></div>
+<div class="cluster mt-4"><a class="btn btn--sm" href="#sg-btn">Small</a><button class="btn is-loading" type="button">Loading</button><button class="btn" type="button" disabled>Disabled</button><button class="btn is-done" type="button">✓ Added</button><button class="icon-btn" type="button" aria-label="Search"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-search"/></svg></button></div></section>
+
+<section class="sg-block" aria-labelledby="sg-badge"><h2 id="sg-badge">Badges, chips and breadcrumb</h2>
+<div class="cluster"><span class="badge badge--fungicide">Fungicide</span><span class="badge badge--herbicide">Herbicide</span><span class="badge badge--insecticide">Insecticide</span><span class="badge badge--fertilizer">Fertiliser</span><span class="badge badge--seed">Seed</span><span class="badge badge--biological">Biological</span><span class="badge badge--outline">DEKALB</span></div>
+<div class="cluster mt-4"><a class="chip" href="#sg-badge">Coffee</a><span class="chip chip--removable">Coffee leaf rust<button class="chip__x" type="button" aria-label="Remove filter: Coffee leaf rust"><svg class="icon icon--xs" aria-hidden="true" focusable="false"><use href="#i-close"/></svg></button></span></div>
+<nav class="breadcrumb" aria-label="Breadcrumb example"><ol><li><a href="/">Home</a></li><li><a href="/products/">Products</a></li><li><span aria-current="page">ALTO</span></li></ol></nav></section>
+
+<section class="sg-block" aria-labelledby="sg-cards"><h2 id="sg-cards">Product card, tiles, news card, dealer card</h2>
+<div class="grid grid--cards">{{{html.featured_cards}}}</div>
+<div class="grid grid--cats mt-6">{{{html.category_tiles}}}</div>
+<div class="grid grid--3 mt-6">{{{html.latest_news}}}</div>
+<div class="grid grid--cards mt-6">{{{html.dealer_cards}}}</div></section>
+
+<section class="sg-block" aria-labelledby="sg-pack"><h2 id="sg-pack">Pack tile, key facts, safety panel, document rows</h2>
+<div class="split"><div><div class="pack pack--fungicide pack--lg" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg><span class="pack__name">PRODUCT NAME</span><span class="pack__soon">Pack photo coming soon</span></div></div>
+<div class="stack">
+<dl class="facts"><div class="facts__row"><dt>Active ingredient</dt><dd>Example 100 g/L</dd></div><div class="facts__row"><dt>Formulation</dt><dd>Suspension concentrate (SC)</dd></div></dl>
+<section class="panel safety safety--danger"><h2 class="panel__title">Safety</h2><dl class="facts"><div class="facts__row"><dt>Signal word</dt><dd><span class="safety__signal safety__signal--danger">Danger</span></dd></div><div class="facts__row"><dt>Hazard pictograms</dt><dd><ul class="ghs"><li class="ghs__item"><span class="ghs__sym" aria-hidden="true"><span>06</span></span>Toxic</li><li class="ghs__item"><span class="ghs__sym" aria-hidden="true"><span>09</span></span>Harmful to the environment</li></ul></dd></div></dl></section>
+<div><div class="doc"><span class="doc__name"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg><span>Product label<span class="doc__meta">PDF · 420 KB</span></span></span><a class="btn btn--outline btn--sm" href="#sg-pack">Download label</a></div><div class="doc"><span class="doc__name"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg><span>Safety data sheet (SDS)<span class="doc__meta">Not published online yet</span></span></span><a class="btn btn--secondary btn--sm" href="#sg-pack">Request SDS</a></div></div>
+</div></div></section>
+
+<section class="sg-block" aria-labelledby="sg-forms"><h2 id="sg-forms">Form fields, quantity stepper, alerts</h2>
+<div class="split"><form class="form" novalidate>
+<div class="field"><label class="field__label" for="sg-t">Text field</label><input type="text" class="input" id="sg-t" placeholder="Placeholder"></div>
+<div class="field"><label class="field__label" for="sg-e">Field with an error</label><input type="text" class="input" id="sg-e" aria-invalid="true" aria-describedby="sg-e-err" value="0712"><p class="field__error" id="sg-e-err">Enter a Ugandan mobile number, like 0772 123456</p></div>
+<div class="field"><label class="field__label" for="sg-s">Select</label><select class="select" id="sg-s"><option>Choose</option><option>Option</option></select></div>
+<div class="field"><label class="field__label" for="sg-d">Date</label><input class="input" id="sg-d" type="date"></div>
+<div class="field"><label class="field__label" for="sg-a">Textarea</label><textarea class="textarea" id="sg-a"></textarea></div>
+<label class="choice"><input type="checkbox"><span class="choice__text">Checkbox with a label</span></label>
+<fieldset class="fieldset"><legend>Pills</legend><div class="pills"><label class="pill"><input type="radio" name="sg-p" checked><span>Request price</span></label><label class="pill"><input type="radio" name="sg-p"><span>Check availability</span></label></div></fieldset>
+</form>
+<div class="stack">
+<div class="qty"><button class="qty__btn" type="button" aria-label="Decrease">−</button><input class="qty__input" type="number" value="2" aria-label="Quantity"><button class="qty__btn" type="button" aria-label="Increase">+</button></div>
+<div class="alert"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><div><span class="alert__title">Success</span>Your message was sent.</div></div>
+<div class="alert alert--error"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-alert"/></svg><div><span class="alert__title">Error</span>We could not send that.</div></div>
+<div class="alert alert--info"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-info"/></svg><div><span class="alert__title">Info</span>Send your order and our team will confirm price and payment.</div></div>
+<div class="alert alert--warn"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-alert"/></svg><div><span class="alert__title">Warning</span>Read the label first.</div></div>
+</div></div></section>
+
+<section class="sg-block" aria-labelledby="sg-misc"><h2 id="sg-misc">Stepper, accordion, skeleton, empty state, map container</h2>
+<ol class="steps" role="list"><li class="steps__item"><span class="steps__title">Find</span><p>Search.</p></li><li class="steps__item"><span class="steps__title">Check</span><p>Read the label.</p></li><li class="steps__item"><span class="steps__title">Order</span><p>Send your list.</p></li><li class="steps__item"><span class="steps__title">Pay</span><p>We confirm.</p></li><li class="steps__item"><span class="steps__title">Collect</span><p>Pick up.</p></li></ol>
+<div class="accordion mt-6"><details><summary>Is it still available?</summary><div class="accordion__body">Ask us on WhatsApp and we will confirm stock.</div></details><details><summary>Can you deliver?</summary><div class="accordion__body">Ask about delivery to your area.</div></details></div>
+<div class="grid grid--3 mt-6"><div class="skeleton">&nbsp;</div><div class="skeleton">&nbsp;</div><div class="skeleton">&nbsp;</div></div>
+<div class="empty mt-6"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-search"/></svg><p><strong>Empty state</strong></p><p class="muted">Nothing here yet.</p></div>
+<div class="map-box mt-6"><p>Map container. Loads Leaflet only on request.</p></div></section>
+
+<section class="sg-block" aria-labelledby="sg-ac"><h2 id="sg-ac">Anti-counterfeit module</h2>{{{html.anticounterfeit}}}</section>
+</div>

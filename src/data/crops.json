@@ -1,0 +1,558 @@
+{
+  "_note": "Products for each problem are derived from product tags at build time, so crop pages and the homepage finder always match the catalogue. \"featured\" lists products to show first (seeded from the client starter map, Appendix C).",
+  "crops": {
+    "coffee": {
+      "slug": "coffee",
+      "label": "Coffee",
+      "phrase": "coffee",
+      "groups": [
+        {
+          "type": "disease",
+          "problems": [
+            {
+              "target": "coffee-berry-disease",
+              "featured": ["blyton", "delan", "nativo"]
+            },
+            {
+              "target": "coffee-leaf-rust",
+              "featured": ["alto", "blyton", "delan"]
+            },
+            {
+              "target": "powdery-mildew",
+              "featured": ["thiovit-jet"]
+            }
+          ]
+        },
+        {
+          "type": "pest",
+          "problems": [
+            {
+              "target": "mites",
+              "featured": ["thiovit-jet"]
+            }
+          ]
+        },
+        {
+          "type": "nutrition",
+          "problems": [
+            {
+              "target": "nutrition",
+              "featured": []
+            }
+          ]
+        }
+      ],
+      "intro": "Fungicides, insecticides, herbicides and nutrition products for coffee. Pick a problem below, or browse everything we stock for coffee.",
+      "tips": null
+    },
+    "tea": {
+      "slug": "tea",
+      "label": "Tea",
+      "phrase": "tea",
+      "groups": [
+        {
+          "type": "disease",
+          "problems": [
+            {
+              "target": "powdery-mildew",
+              "featured": []
+            }
+          ]
+        },
+        {
+          "type": "pest",
+          "problems": [
+            {
+              "target": "mites",
+              "featured": []
+            }
+          ]
+        },
+        {
+          "type": "nutrition",
+          "problems": [
+            {
+              "target": "nutrition",
+              "featured": []
+            }
+          ]
+        }
+      ],
+      "intro": "Fungicides, insecticides, herbicides and nutrition products for tea. Pick a problem below, or browse everything we stock for tea.",
+      "tips": null
+    },
+    "sugarcane": {
+      "slug": "sugarcane",
+      "label": "Sugarcane",
+      "phrase": "sugarcane",
+      "groups": [
+        {
+          "type": "weed",
+          "problems": [
+            {
+              "target": "weeds",
+              "featured": []
+            }
+          ]
+        }
+      ],
+      "intro": "Fungicides, insecticides, herbicides and nutrition products for sugarcane. Pick a problem below, or browse everything we stock for sugarcane.",
+      "tips": null
+    },
+    "maize": {
+      "slug": "maize",
+      "label": "Maize",
+      "phrase": "maize",
+      "groups": [
+        {
+          "type": "disease",
+          "problems": [
+            {
+              "target": "grey-leaf-spot",
+              "featured": ["nativo", "ortiva-top"]
+            },
+            {
+              "target": "leaf-blight",
+              "featured": []
+            },
+            {
+              "target": "maize-rust",
+              "featured": []
+            }
+          ]
+        },
+        {
+          "type": "pest",
+          "problems": [
+            {
+              "target": "fall-armyworm",
+              "featured": ["probenzoate", "cropfit", "uphold-sc", "lambdacel"]
+            },
+            {
+              "target": "stalk-borer",
+              "featured": ["tricel", "uphold-sc"]
+            }
+          ]
+        },
+        {
+          "type": "weed",
+          "problems": [
+            {
+              "target": "weeds",
+              "featured": []
+            }
+          ]
+        },
+        {
+          "type": "nutrition",
+          "problems": [
+            {
+              "target": "nutrition",
+              "featured": []
+            }
+          ]
+        },
+        {
+          "type": "seed",
+          "problems": [
+            {
+              "target": "hybrid-seed",
+              "featured": []
+            },
+            {
+              "target": "seed-soil-diseases",
+              "featured": []
+            }
+          ]
+        }
+      ],
+      "intro": "Fungicides, insecticides, herbicides and nutrition products for maize. Pick a problem below, or browse everything we stock for maize.",
+      "tips": "dk-777-planting-tips"
+    },
+    "wheat-barley": {
+      "slug": "wheat-barley",
+      "label": "Wheat & barley",
+      "phrase": "wheat and barley",
+      "groups": [
+        {
+          "type": "disease",
+          "problems": [
+            {
+              "target": "cereal-rusts",
+              "featured": []
+            },
+            {
+              "target": "cereal-leaf-spots",
+              "featured": []
+            },
+            {
+              "target": "powdery-mildew",
+              "featured": []
+            },
+            {
+              "target": "septoria",
+              "featured": []
+            }
+          ]
+        },
+        {
+          "type": "weed",
+          "problems": [
+            {
+              "target": "weeds",
+              "featured": []
+            }
+          ]
+        },
+        {
+          "type": "nutrition",
+          "problems": [
+            {
+              "target": "nutrition",
+              "featured": []
+            },
+            {
+              "target": "lodging",
+              "featured": []
+            }
+          ]
+        },
+        {
+          "type": "seed",
+          "problems": [
+            {
+              "target": "seed-soil-diseases",
+              "featured": []
+            }
+          ]
+        }
+      ],
+      "intro": "Fungicides, insecticides, herbicides and nutrition products for wheat and barley. Pick a problem below, or browse everything we stock for wheat and barley.",
+      "tips": null
+    },
+    "soybean-groundnut": {
+      "slug": "soybean-groundnut",
+      "label": "Soybean & groundnut",
+      "phrase": "soybean and groundnut",
+      "groups": [
+        {
+          "type": "weed",
+          "problems": [
+            {
+              "target": "weeds",
+              "featured": []
+            }
+          ]
+        },
+        {
+          "type": "seed",
+          "problems": [
+            {
+              "target": "seed-inoculation",
+              "featured": []
+            },
+            {
+              "target": "seed-soil-diseases",
+              "featured": []
+            }
+          ]
+        }
+      ],
+      "intro": "Fungicides, insecticides, herbicides and nutrition products for soybean and groundnut. Pick a problem below, or browse everything we stock for soybean and groundnut.",
+      "tips": null
+    },
+    "potatoes": {
+      "slug": "potatoes",
+      "label": "Potatoes",
+      "phrase": "potatoes",
+      "groups": [
+        {
+          "type": "disease",
+          "problems": [
+            {
+              "target": "late-blight",
+              "featured": ["consento", "infinito", "orvego", "revus", "ridomil-gold", "acrobat"]
+            },
+            {
+              "target": "early-blight",
+              "featured": []
+            }
+          ]
+        },
+        {
+          "type": "pest",
+          "problems": [
+            {
+              "target": "nematodes",
+              "featured": []
+            },
+            {
+              "target": "tuber-moth",
+              "featured": []
+            }
+          ]
+        },
+        {
+          "type": "weed",
+          "problems": [
+            {
+              "target": "weeds",
+              "featured": []
+            }
+          ]
+        }
+      ],
+      "intro": "Fungicides, insecticides, herbicides and nutrition products for potatoes. Pick a problem below, or browse everything we stock for potatoes.",
+      "tips": null
+    },
+    "tomatoes": {
+      "slug": "tomatoes",
+      "label": "Tomatoes",
+      "phrase": "tomatoes",
+      "groups": [
+        {
+          "type": "disease",
+          "problems": [
+            {
+              "target": "late-blight",
+              "featured": []
+            },
+            {
+              "target": "early-blight",
+              "featured": []
+            },
+            {
+              "target": "botrytis",
+              "featured": []
+            },
+            {
+              "target": "powdery-mildew",
+              "featured": []
+            }
+          ]
+        },
+        {
+          "type": "pest",
+          "problems": [
+            {
+              "target": "aphids",
+              "featured": []
+            },
+            {
+              "target": "tuta-absoluta",
+              "featured": []
+            },
+            {
+              "target": "whitefly",
+              "featured": []
+            },
+            {
+              "target": "nematodes",
+              "featured": []
+            }
+          ]
+        },
+        {
+          "type": "nutrition",
+          "problems": [
+            {
+              "target": "nutrition",
+              "featured": []
+            }
+          ]
+        }
+      ],
+      "intro": "Fungicides, insecticides, herbicides and nutrition products for tomatoes. Pick a problem below, or browse everything we stock for tomatoes.",
+      "tips": null
+    },
+    "vegetables": {
+      "slug": "vegetables",
+      "label": "Vegetables",
+      "phrase": "vegetables",
+      "groups": [
+        {
+          "type": "disease",
+          "problems": [
+            {
+              "target": "bean-rust",
+              "featured": []
+            },
+            {
+              "target": "anthracnose",
+              "featured": []
+            },
+            {
+              "target": "angular-leaf-spot",
+              "featured": []
+            },
+            {
+              "target": "ascochyta",
+              "featured": []
+            },
+            {
+              "target": "downy-mildew",
+              "featured": []
+            },
+            {
+              "target": "powdery-mildew",
+              "featured": []
+            },
+            {
+              "target": "purple-blotch",
+              "featured": []
+            },
+            {
+              "target": "bacterial-blight",
+              "featured": []
+            },
+            {
+              "target": "botrytis",
+              "featured": []
+            }
+          ]
+        },
+        {
+          "type": "pest",
+          "problems": [
+            {
+              "target": "aphids",
+              "featured": []
+            },
+            {
+              "target": "diamondback-moth",
+              "featured": []
+            },
+            {
+              "target": "whitefly",
+              "featured": []
+            },
+            {
+              "target": "nematodes",
+              "featured": []
+            }
+          ]
+        },
+        {
+          "type": "weed",
+          "problems": [
+            {
+              "target": "weeds",
+              "featured": []
+            }
+          ]
+        },
+        {
+          "type": "nutrition",
+          "problems": [
+            {
+              "target": "nutrition",
+              "featured": []
+            }
+          ]
+        }
+      ],
+      "intro": "Fungicides, insecticides, herbicides and nutrition products for vegetables. Pick a problem below, or browse everything we stock for vegetables.",
+      "tips": null
+    },
+    "flowers-roses": {
+      "slug": "flowers-roses",
+      "label": "Flowers & roses",
+      "phrase": "flowers and roses",
+      "groups": [
+        {
+          "type": "disease",
+          "problems": [
+            {
+              "target": "downy-mildew",
+              "featured": []
+            },
+            {
+              "target": "botrytis",
+              "featured": []
+            },
+            {
+              "target": "powdery-mildew",
+              "featured": ["bellis", "collis", "dagonis", "impulse", "solvit-175-ew", "ortiva"]
+            },
+            {
+              "target": "carnation-rust",
+              "featured": []
+            },
+            {
+              "target": "black-spot",
+              "featured": []
+            }
+          ]
+        },
+        {
+          "type": "pest",
+          "problems": [
+            {
+              "target": "nematodes",
+              "featured": []
+            },
+            {
+              "target": "mites",
+              "featured": []
+            }
+          ]
+        }
+      ],
+      "intro": "Fungicides, insecticides, herbicides and nutrition products for flowers and roses. Pick a problem below, or browse everything we stock for flowers and roses.",
+      "tips": null
+    },
+    "tobacco": {
+      "slug": "tobacco",
+      "label": "Tobacco",
+      "phrase": "tobacco",
+      "groups": [
+        {
+          "type": "weed",
+          "problems": [
+            {
+              "target": "weeds",
+              "featured": []
+            }
+          ]
+        }
+      ],
+      "intro": "Fungicides, insecticides, herbicides and nutrition products for tobacco. Pick a problem below, or browse everything we stock for tobacco.",
+      "tips": null
+    },
+    "cotton": {
+      "slug": "cotton",
+      "label": "Cotton",
+      "phrase": "cotton",
+      "groups": [
+        {
+          "type": "pest",
+          "problems": [
+            {
+              "target": "bollworm",
+              "featured": []
+            },
+            {
+              "target": "cutworm",
+              "featured": []
+            },
+            {
+              "target": "fruit-fly",
+              "featured": []
+            }
+          ]
+        },
+        {
+          "type": "nutrition",
+          "problems": [
+            {
+              "target": "nutrition",
+              "featured": []
+            }
+          ]
+        }
+      ],
+      "intro": "Fungicides, insecticides, herbicides and nutrition products for cotton. Pick a problem below, or browse everything we stock for cotton.",
+      "tips": null
+    }
+  }
+}

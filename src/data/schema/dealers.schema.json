@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "UCCL dealer or agent",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "name", "district", "region", "address", "phone", "whatsapp", "lat", "lng"],
+    "additionalProperties": false,
+    "properties": {
+      "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+      "name": { "type": "string", "minLength": 2 },
+      "head_office": { "type": "boolean" },
+      "district": { "type": "string" },
+      "region": { "type": "string", "enum": ["Central", "Eastern", "Northern", "Western"] },
+      "address": { "type": "string" },
+      "phone": { "type": ["string", "null"], "pattern": "^\\+2567[0-9]{8}$|^\\+2564[0-9]{8,9}$" },
+      "whatsapp": { "type": ["string", "null"], "pattern": "^2567[0-9]{8}$" },
+      "lat": { "type": ["number", "null"], "minimum": -2, "maximum": 5 },
+      "lng": { "type": ["number", "null"], "minimum": 29, "maximum": 36 }
+    }
+  }
+}

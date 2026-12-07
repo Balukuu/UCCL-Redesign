@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "UCCL controlled vocabularies",
+  "type": "object",
+  "required": ["categories", "crops", "crop_pages", "targets", "brands", "target_types"],
+  "properties": {
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "slug", "label", "short", "type", "pesticide", "intro", "subgroups", "range_note"],
+        "properties": {
+          "id": { "type": "string" },
+          "slug": { "type": "string" },
+          "label": { "type": "string" },
+          "short": { "type": "string" },
+          "type": { "type": "string" },
+          "pesticide": { "type": "boolean" },
+          "intro": { "type": "string", "maxLength": 420 },
+          "range_note": { "type": "array", "items": { "type": "string" } },
+          "subgroups": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "label", "type"],
+              "properties": { "id": { "type": "string" }, "label": { "type": "string" }, "type": { "type": "string" } }
+            }
+          }
+        }
+      }
+    },
+    "crops": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["slug", "label", "group", "phrase"],
+        "properties": {
+          "slug": { "type": "string" },
+          "label": { "type": "string" },
+          "group": { "type": ["string", "null"] },
+          "phrase": { "type": "string" }
+        }
+      }
+    },
+    "crop_pages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["slug", "label", "phrase"],
+        "properties": { "slug": { "type": "string" }, "label": { "type": "string" }, "phrase": { "type": "string" } }
+      }
+    },
+    "targets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["slug", "label", "type", "phrase"],
+        "properties": {
+          "slug": { "type": "string" },
+          "label": { "type": "string" },
+          "type": { "type": "string", "enum": ["disease", "pest", "weed", "nutrition", "seed"] },
+          "phrase": { "type": "string" }
+        }
+      }
+    },
+    "brands": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["slug", "label"],
+        "properties": { "slug": { "type": "string" }, "label": { "type": "string" } }
+      }
+    },
+    "target_types": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "label"],
+        "properties": { "id": { "type": "string" }, "label": { "type": "string" } }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "head-office",
+    "name": "UCCL Head Office & Shop",
+    "head_office": true,
+    "district": "Kampala",
+    "region": "Central",
+    "address": "Bata Compound, Plot 92/94, 5th Street, Industrial Area, Kampala",
+    "phone": "+256742333474",
+    "whatsapp": "256742333474",
+    "lat": null,
+    "lng": null
+  }
+]

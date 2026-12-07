@@ -1,0 +1,178 @@
+@layer layout {
+  .container {
+    inline-size: min(100% - 2 * var(--space-4), var(--container));
+    margin-inline: auto;
+  }
+  @media (min-width: 768px) {
+    .container {
+      inline-size: min(100% - 2 * var(--space-8), var(--container));
+    }
+  }
+  .section {
+    padding-block: var(--space-12);
+  }
+  .section--tight {
+    padding-block: var(--space-8);
+  }
+  .section--alt {
+    background: var(--color-surface-alt);
+  }
+  @media (min-width: 1024px) {
+    .section {
+      padding-block: var(--space-16);
+    }
+  }
+  .section__head {
+    display: grid;
+    gap: var(--space-2);
+    margin-block-end: var(--space-8);
+  }
+  .section__head p {
+    color: var(--color-ink-muted);
+  }
+  .section__head--row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    justify-content: space-between;
+    gap: var(--space-4);
+  }
+  .section__title {
+    font-size: var(--step-2);
+    letter-spacing: -0.02em;
+  }
+  .eyebrow {
+    font-size: var(--step--1);
+    font-weight: 650;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-primary-700);
+  }
+  .skip-link {
+    position: fixed;
+    inset-block-start: var(--space-2);
+    inset-inline-start: var(--space-2);
+    z-index: 100;
+    padding: var(--space-3) var(--space-4);
+    background: var(--color-primary-900);
+    color: #fff;
+    border-radius: var(--radius-md);
+    transform: translateY(-200%);
+  }
+  .skip-link:focus {
+    transform: none;
+  }
+  .stack > * + * {
+    margin-block-start: var(--stack-gap, var(--space-4));
+  }
+  .cluster {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    align-items: center;
+  }
+  .grid {
+    display: grid;
+    gap: var(--space-4);
+  }
+  .grid--cards {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+  }
+  .grid--cats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .grid--cats > :last-child {
+    grid-column: span 2;
+  }
+  @media (min-width: 560px) {
+    .grid--cats {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+  @media (min-width: 1180px) {
+    .grid--cats {
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+    }
+    .grid--cats > :last-child {
+      grid-column: auto;
+    }
+  }
+  .grid--tiles {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 10.5rem), 1fr));
+  }
+  .grid--2 {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  }
+  .grid--3 {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  }
+  .split {
+    display: grid;
+    gap: var(--space-8);
+  }
+  @media (min-width: 1024px) {
+    .split {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      align-items: start;
+    }
+    .split--wide-start {
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    }
+  }
+  .form-span {
+    grid-column: 1 / -1;
+  }
+  .prose > * + * {
+    margin-block-start: var(--space-4);
+  }
+  .prose h2 {
+    margin-block-start: var(--space-8);
+    font-size: var(--step-2);
+  }
+  .prose h3 {
+    margin-block-start: var(--space-6);
+    font-size: var(--step-1);
+  }
+  .prose ul,
+  .prose ol {
+    padding-inline-start: var(--space-6);
+  }
+  .prose li + li {
+    margin-block-start: var(--space-2);
+  }
+  .page-head {
+    padding-block: var(--space-8) var(--space-6);
+    background: linear-gradient(180deg, var(--color-surface-alt), var(--color-surface));
+  }
+  .page-head p {
+    color: var(--color-ink-muted);
+    margin-block-start: var(--space-3);
+    font-size: var(--step-1);
+    letter-spacing: -0.005em;
+  }
+  .page-head--dark {
+    background: var(--color-primary-900);
+    color: #fff;
+  }
+  .page-head--dark h1 {
+    color: #fff;
+  }
+  .page-head--dark p {
+    color: #d6e8d0;
+  }
+  /* On phones, leave room for the bottom action bar */
+  @media (max-width: 767.98px) {
+    body {
+      padding-block-end: calc(var(--action-bar-h) + env(safe-area-inset-bottom));
+    }
+  }
+}
+@layer layout {
+  .nf {
+    justify-items: center;
+    max-inline-size: 40rem;
+  }
+  .nf p {
+    margin-inline: auto;
+  }
+}
