@@ -160,12 +160,6 @@
   .page-head--dark p {
     color: #d6e8d0;
   }
-  /* On phones, leave room for the bottom action bar */
-  @media (max-width: 767.98px) {
-    body {
-      padding-block-end: calc(var(--action-bar-h) + env(safe-area-inset-bottom));
-    }
-  }
 }
 @layer layout {
   .nf {

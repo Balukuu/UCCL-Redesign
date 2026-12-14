@@ -1002,4 +1002,18 @@
     letter-spacing: -0.01em;
     color: var(--color-primary-900);
   }
+
+  /* Phones: shorter hero, so the product finder is reachable with one flick */
+  @media (max-width: 479.98px) {
+    .hero__bento .hero-photo {
+      display: none;
+    }
+  }
+  @media (max-width: 899.98px) {
+    /* beats the height attribute, which would otherwise pin the collage to the file's pixel height */
+    .mission__main,
+    .mission__inset {
+      block-size: auto;
+    }
+  }
 }

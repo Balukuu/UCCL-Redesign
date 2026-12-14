@@ -106,7 +106,7 @@ export function productSeo(p) {
 /* Product photo, if the product has one. Cards use the smallest rendition (srcset picks up the larger
    one on dense screens); the product page uses the large one, eagerly, because it is the LCP element. */
 const IMG_SIZES = {
-  card: '(min-width: 1100px) 22vw, (min-width: 700px) 32vw, 48vw',
+  card: '(min-width: 1100px) 22vw, (min-width: 700px) 32vw, (min-width: 600px) 48vw, 104px',
   page: '(min-width: 900px) 46vw, 100vw',
 };
 export function productPhoto(p, big = false) {

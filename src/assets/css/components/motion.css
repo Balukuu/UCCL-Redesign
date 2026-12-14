@@ -192,4 +192,14 @@
       transform: translateY(0) scale(1);
     }
   }
+
+  /* Phones: keep the pause control, drop the tiny dots that sat on top of the headline */
+  @media (max-width: 599.98px) {
+    .hero__dots {
+      display: none;
+    }
+    .hero__controls {
+      padding: 0.3rem;
+    }
+  }
 }

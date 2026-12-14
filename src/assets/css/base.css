@@ -80,6 +80,10 @@
     text-underline-offset: 0.18em;
     text-decoration-thickness: 0.08em;
   }
+  /* A phone number in text never breaks across two lines (buttons may wrap on the narrowest phones) */
+  a[href^='tel:']:not(.btn) {
+    white-space: nowrap;
+  }
   a:not([class]) {
     color: var(--color-primary-700);
   }

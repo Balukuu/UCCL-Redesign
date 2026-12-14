@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Zero-dependency static site build (Node >= 20). `npm run build` → dist/
 import { readFileSync, writeFileSync, mkdirSync, rmSync, cpSync, readdirSync, existsSync } from 'node:fs';
-import { join, dirname } from 'node:path';
+import { join, dirname, relative } from 'node:path';
 import { gzipSync } from 'node:zlib';
 import { loadData, ROOT, SRC } from './lib/data.mjs';
 import { makeRenderer } from './lib/template.mjs';
@@ -75,7 +75,7 @@ const CRITICAL = new Set([
   'components/form.css',
   'components/motion.css',
 ]);
-for (const f of walk(join(cssDir, 'components')).map((p) => 'components/' + p.split('/').pop()))
+for (const f of walk(join(cssDir, 'components')).map((p) => relative(cssDir, p).replace(/\\/g, '/')))
   if (!cssOrder.includes(f)) throw new Error(`CSS file ${f} is not listed in tools/build.mjs cssOrder`);
 const cssFiles = cssOrder.map((f) => [f, readFileSync(join(cssDir, f), 'utf8')]);
 const spriteCss =
@@ -356,7 +356,7 @@ html.safety_rows = alpha
       p.documents[kind]
         ? `<a class="btn btn--outline btn--sm" href="${p.documents[kind]}" download data-doc="${kind}" data-slug="${p.slug}">Download<span class="visually-hidden"> ${kind === 'sds' ? 'SDS' : 'label'} for ${esc(p.name)}</span> <span class="muted">(${formatBytes(p.documents[`${kind}_bytes`] || 0)})</span></a>`
         : `<a class="btn btn--secondary btn--sm" href="${p.url}?enquiry=${kind}#enquire">Request<span class="visually-hidden"> ${kind === 'sds' ? 'SDS' : 'label'} for ${esc(p.name)}</span></a>`;
-    return `<tr data-filter-item data-text="${esc(`${p.name} ${p.typeLabel} ${p.ai}`.toLowerCase())}"><th scope="row"><a href="${p.url}">${esc(p.name)}</a><span class="muted"> · ${esc(p.typeLabel)}</span></th><td>${cell('label')}</td><td>${cell('sds')}</td></tr>`;
+    return `<tr data-filter-item data-text="${esc(`${p.name} ${p.typeLabel} ${p.ai}`.toLowerCase())}"><th scope="row"><a href="${p.url}">${esc(p.name)}</a><span class="muted doc-table__type"><span class="doc-table__sep"> · </span>${esc(p.typeLabel)}</span></th><td>${cell('label')}</td><td>${cell('sds')}</td></tr>`;
   })
   .join('');
 html.docs_online = String(docsOnline);
@@ -686,7 +686,7 @@ for (const n of data.news) {
     description: fit([
       n.excerpt,
       'News and farm tips from Uganda Crop Care, Kampala.',
-      'Better Harvests, Stronger Communities.',
+      `${site.tagline}.`,
     ]),
     crumbs: [
       ['News & tips', '/news/'],
@@ -704,7 +704,7 @@ for (const n of data.news) {
 
 /* ================================================================== verify links, then write */
 const publicPaths = new Set([...outputs.keys()]);
-const assetFiles = new Set(walk(OUT).map((f) => '/' + f.slice(OUT.length + 1)));
+const assetFiles = new Set(walk(OUT).map((f) => '/' + relative(OUT, f).replace(/\\/g, '/')));
 const broken = [];
 const exists = (p) => publicPaths.has(p) || assetFiles.has(p) || publicPaths.has(p.endsWith('/') ? p : p + '/');
 for (const [path, { html: h }] of outputs) {

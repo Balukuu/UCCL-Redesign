@@ -1,12 +1,12 @@
 <footer class="site-footer">
 <div class="container">
 <div class="footer__grid">
-<div class="footer__brand">
+<div class="footer__brand footer__wide">
 <img src="/assets/img/brand/uccl-logo.png" width="160" height="56" alt="Uganda Crop Care Limited" loading="lazy" decoding="async">
 <p class="footer__tag">{{site.tagline}}</p>
 <address>{{site.address.street}}<br>{{site.address.locality}}, {{site.address.country}}</address>
 </div>
-<div>
+<div class="footer__wide">
 <h2>Contact</h2>
 <ul class="footer__list">
 <li><a href="{{x.tel}}">{{x.phone}}</a></li>
@@ -23,9 +23,9 @@
 <h2>Shop by crop</h2>
 <ul class="footer__list">{{{html.footer_crops}}}</ul>
 </div>
-<div>
+<div class="footer__wide">
 <h2>Company</h2>
-<ul class="footer__list">
+<ul class="footer__list footer__list--2col">
 <li><a href="/about/">About us</a></li>
 <li><a href="/services/">Services</a></li>
 <li><a href="/dealers/">Find a dealer</a></li>

@@ -832,15 +832,13 @@
     color: #d6e8d0;
   }
   .contact-dark-list a {
+    margin-inline-end: 0.3rem;
     color: #fff;
     font-weight: 600;
     text-decoration: none;
   }
   .contact-dark-list a:hover {
     text-decoration: underline;
-  }
-  .contact-dark-list .muted {
-    color: #b7d8b0;
   }
   .contact-dark-hours {
     display: grid;
@@ -962,5 +960,63 @@
   .sg-swatch--ok {
     background: var(--color-success);
     color: #fff;
+  }
+
+  /* Phones: paired footer columns instead of one long list, and clearance for the fixed action bar */
+  @media (max-width: 767.98px) {
+    .site-footer {
+      padding-block-end: calc(var(--space-6) + var(--action-bar-h) + env(safe-area-inset-bottom));
+    }
+  }
+  @media (max-width: 599.98px) {
+    .footer__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-6) var(--space-4);
+    }
+    .footer__wide {
+      grid-column: 1 / -1;
+    }
+    .footer__list--2col {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: var(--space-4);
+    }
+    /* All three document columns fit without sideways scrolling */
+    .doc-library {
+      padding: var(--space-4);
+    }
+    .doc-table th,
+    .doc-table td {
+      padding: 0.6rem 0.4rem;
+    }
+    .doc-table tr > :first-child {
+      padding-inline-start: 0.7rem;
+      overflow-wrap: break-word;
+    }
+    .doc-table .btn {
+      padding-inline: 0.55rem;
+      font-size: 0.8rem;
+    }
+    .doc-table__type {
+      display: block;
+      font-weight: 450;
+    }
+    .doc-table__sep {
+      display: none;
+    }
+  }
+  @media (max-width: 359.98px) {
+    .doc-library {
+      padding: var(--space-3);
+    }
+    .doc-table th,
+    .doc-table td {
+      padding-inline: 0.2rem;
+    }
+    .doc-table tr > :first-child {
+      padding-inline-start: 0.5rem;
+    }
+    .doc-table__type {
+      font-size: 0.75rem;
+    }
   }
 }

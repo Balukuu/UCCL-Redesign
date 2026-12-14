@@ -16,6 +16,9 @@
   .muted {
     color: var(--color-ink-muted);
   }
+  .contact-dark-list .muted {
+    color: #b7d8b0;
+  }
   .center {
     text-align: center;
   }
@@ -56,9 +59,13 @@
     .qty__input,
     .breadcrumb a,
     .row-item__name,
-    .product-card__title a,
     .news-card__title a,
     .doc-table th a,
+    .contact-dark-list a,
+    .about-visit__list a,
+    .footer__list a,
+    .footer__bottom a,
+    .crop-jump__pill,
     .brand {
       min-block-size: 44px;
     }
@@ -69,7 +76,10 @@
     .breadcrumb a,
     .row-item__name,
     .doc-table th a,
-    .product-card__title a,
+    .contact-dark-list a,
+    .about-visit__list a,
+    .footer__list a,
+    .footer__bottom a,
     .news-card__title a {
       display: inline-flex;
       align-items: center;
@@ -79,6 +89,25 @@
     }
     .breadcrumb a {
       padding-inline: 0.25rem;
+    }
+    /* Targets above already carry their own spacing */
+    .footer__list,
+    .contact-dark-list {
+      gap: 0;
+    }
+    /* Small visual controls keep their look but get a thumb-sized hit area */
+    .hero__dot,
+    .hero__pause {
+      position: relative;
+    }
+    .hero__dot::after,
+    .hero__pause::after {
+      content: '';
+      position: absolute;
+      inset: -18px -3px;
+    }
+    .hero__pause::after {
+      inset: -8px;
     }
   }
 }

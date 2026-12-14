@@ -736,4 +736,54 @@
     color: #d6e8d0;
     max-inline-size: 56ch;
   }
+
+  /* Phones: compact row cards (thumbnail beside the text) so a screen shows several products, not one */
+  @media (max-width: 599.98px) {
+    .product-card {
+      display: grid;
+      grid-template-columns: 6.5rem minmax(0, 1fr);
+      grid-template-rows: 1fr auto;
+      content-visibility: auto;
+      contain-intrinsic-size: auto 13rem;
+    }
+    .product-card__media {
+      grid-row: 1 / -1;
+      aspect-ratio: auto;
+      border-radius: var(--radius-lg) 0 0 var(--radius-lg);
+      position: relative;
+    }
+    .product-card__media .pack {
+      border-radius: 0;
+      padding: var(--space-2);
+    }
+    /* The name is the card title right beside the tile */
+    .product-card__media .pack__name {
+      display: none;
+    }
+    /* Out of flow, so a tall photo never stretches the row */
+    .product-card__img {
+      position: absolute;
+      inset: 0;
+    }
+    .product-card__body {
+      padding: var(--space-3) var(--space-3) 0;
+      gap: 0.35rem;
+    }
+    .product-card__title {
+      font-size: 1.05rem;
+    }
+    .product-card__summary {
+      font-size: 0.875rem;
+      line-height: 1.45;
+      -webkit-line-clamp: 2;
+      line-clamp: 2;
+    }
+    .product-card__actions {
+      padding: var(--space-2) var(--space-3) var(--space-3);
+    }
+    /* The whole card already opens the product page */
+    .product-card__actions .btn--ghost {
+      display: none;
+    }
+  }
 }
