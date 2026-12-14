@@ -1003,10 +1003,73 @@
     color: var(--color-primary-900);
   }
 
-  /* Phones: shorter hero, so the product finder is reachable with one flick */
-  @media (max-width: 479.98px) {
+  /* Phones: the photo stays clear at the top, the words sit at its foot, and the stat card moves below the photo.
+     The photo, shade and pause button are pinned to grid row 1; the stat card takes row 2. */
+  @media (max-width: 599.98px) {
+    .hero {
+      grid-template-rows: clamp(500px, 70svh, 580px) auto;
+      row-gap: var(--space-3);
+      min-block-size: 0;
+      background: none;
+      border-radius: 0;
+      box-shadow: none;
+      overflow: visible;
+    }
+    .hero__slides,
+    .hero::after,
+    .hero__controls {
+      grid-row: 1 / 2; /* explicit end line: otherwise these positioned layers stretch behind the stat card */
+    }
+    .hero__slides,
+    .hero::after {
+      border-radius: var(--radius-xl);
+    }
+    .hero__slides {
+      background: var(--color-primary-900);
+    }
+    .hero::after {
+      background: linear-gradient(
+        180deg,
+        rgb(7 28 16 / 0) 0%,
+        rgb(7 28 16 / 0) 32%,
+        rgb(7 28 16 / 0.8) 58%,
+        rgb(7 28 16 / 0.95) 100%
+      );
+    }
+    .hero__inner {
+      display: contents;
+    }
+    .hero__copy {
+      grid-row: 1;
+      padding: 1.1rem;
+    }
+    .hero h1 {
+      font-size: clamp(1.75rem, 0.75rem + 5vw, 2.1rem);
+    }
+    .hero__lead-more,
     .hero__bento .hero-photo {
       display: none;
+    }
+    .hero__actions {
+      gap: var(--space-2);
+    }
+    .hero__actions .btn {
+      padding-inline-start: 0.85rem;
+      font-size: 0.88rem;
+      white-space: nowrap;
+    }
+    .hero__actions .btn--glass {
+      padding-inline-end: 0.85rem;
+    }
+    .hero__bento {
+      grid-row: 2;
+      grid-template-columns: 1fr;
+    }
+    .hero-stat {
+      background: var(--color-primary-900);
+      border-color: transparent;
+      border-radius: var(--radius-card);
+      box-shadow: none;
     }
   }
   @media (max-width: 899.98px) {
