@@ -15,7 +15,7 @@
             },
             {
               "target": "coffee-leaf-rust",
-              "featured": ["alto", "blyton", "delan"]
+              "featured": ["blyton", "delan"]
             },
             {
               "target": "powdery-mildew",
@@ -126,7 +126,7 @@
           "problems": [
             {
               "target": "fall-armyworm",
-              "featured": ["probenzoate", "cropfit", "uphold-sc", "lambdacel"]
+              "featured": ["probenzoate", "uphold-sc", "lambdacel"]
             },
             {
               "target": "stalk-borer",
@@ -210,10 +210,6 @@
             {
               "target": "nutrition",
               "featured": []
-            },
-            {
-              "target": "lodging",
-              "featured": []
             }
           ]
         },
@@ -271,7 +267,7 @@
           "problems": [
             {
               "target": "late-blight",
-              "featured": ["consento", "infinito", "orvego", "revus", "ridomil-gold", "acrobat"]
+              "featured": ["infinito", "orvego", "revus", "ridomil-gold", "acrobat"]
             },
             {
               "target": "early-blight",

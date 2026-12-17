@@ -2,6 +2,22 @@
 
 All notable changes to this project. Format follows [Keep a Changelog](https://keepachangelog.com/).
 
+## [Unreleased]
+
+### Changed
+
+- Copy updates requested by UCCL: hero and stat text now say "foliar and granular fertilisers" instead of "foliar nutrition"; the home
+  solutions heading reads "Crop Protection, Hybrid Seed & Field Agronomy"; the Crop Protection card covers plantation and field crops,
+  vegetables and ornamentals; the Seeds & Plant Nutrition card adds vegetable seeds and granular fertilisers; the About intro says
+  "genuine crop protection products".
+- Partner brand DuPont replaced by Corteva Agriscience (logo and name).
+
+### Removed
+
+- 14 products UCCL does not deal in: ALTO, Atracel, Broadstrike, Bullet SC, CECECE, CHORUS, Command, CONSENTO, CROPFIT, Cropzine,
+  CYPERCEL, Delfan Plus, DIVIDEND, El MCPA (111 → 97 products). Also removed the now-empty "Growth regulators" sub-group and the
+  "Lodging control" target on the wheat page, and the matching QA expectations.
+
 ## [1.1.0] — 2026-12-07
 
 ### Added

@@ -268,22 +268,20 @@ const must = (q, expected, { only = false } = {}) => {
     fail('search', `"${q}" returned ${got.length}, expected ${expected.length}: ${got.join(', ')}`);
   else ok(`"${q}" → ${got.length} result(s)${expected.length < 8 ? ': ' + got.slice(0, 8).join(', ') : ''}`);
 };
-must('rust', ['ALTO', 'BLYTON', 'DELAN', 'FOLICUR', 'ZANTARA']);
-must('coffee', ['ALTO', 'BLYTON', 'DELAN', 'NATIVO', 'THIOVIT JET', 'Wuxal Boron']);
+must('rust', ['BLYTON', 'DELAN', 'FOLICUR', 'ZANTARA']);
+must('coffee', ['BLYTON', 'DELAN', 'NATIVO', 'THIOVIT JET', 'Wuxal Boron']);
 must('glyphosate', ['Roundup', 'Roundup Turbo', 'Glycel', 'Speed'], { only: true });
 must('dk777', ['DEKALB DK 777']);
 must('DK 777', ['DEKALB DK 777']);
 must('dk-777', ['DEKALB DK 777']);
 must('ridomil', ['RIDOMIL GOLD'], { only: true });
 must('RIDOMIL GOLD', ['RIDOMIL GOLD']);
-must('tuta', ['PROBENZOATE', 'CROPFIT']);
-must('armyworm', ['PROBENZOATE', 'CROPFIT', 'UPHOLD SC', 'LAMBDACEL']);
+must('tuta', ['PROBENZOATE']);
+must('armyworm', ['PROBENZOATE', 'UPHOLD SC', 'LAMBDACEL']);
 must('cbd', ['BLYTON', 'DELAN', 'NATIVO']);
-must('faw', ['PROBENZOATE', 'CROPFIT', 'UPHOLD SC', 'LAMBDACEL']);
+must('faw', ['PROBENZOATE', 'UPHOLD SC', 'LAMBDACEL']);
 must('weedkiller', ['Roundup', 'Basagran']);
-must('roses botrytis', ['CHORUS', 'SCALA', 'SWITCH', 'PICATINA FLORA', 'TECTO', 'TELDOR']);
-const lowQ = names('roses botrytis');
-if (lowQ.includes('ALTO')) fail('search', '"roses botrytis" should not return ALTO');
+must('roses botrytis', ['SCALA', 'SWITCH', 'PICATINA FLORA', 'TECTO', 'TELDOR']);
 if (names('zzzzqq').length) fail('search', 'nonsense query returned results');
 if (JSON.stringify(names('Ridomil').slice(0, 1)) !== JSON.stringify(names('RIDOMIL').slice(0, 1)))
   fail('search', 'case sensitivity');
@@ -300,10 +298,10 @@ const finder = (crop, target, expected) => {
     ? fail('finder', `${crop}+${target} missing ${miss}`)
     : ok(`finder ${crop} + ${target} → ${got.join(', ')}`);
 };
-finder('coffee', 'coffee-leaf-rust', ['ALTO', 'BLYTON', 'DELAN']);
-finder('potatoes', 'late-blight', ['CONSENTO', 'INFINITO', 'ORVEGO', 'REVUS', 'RIDOMIL GOLD', 'ACROBAT']);
+finder('coffee', 'coffee-leaf-rust', ['BLYTON', 'DELAN']);
+finder('potatoes', 'late-blight', ['INFINITO', 'ORVEGO', 'REVUS', 'RIDOMIL GOLD', 'ACROBAT']);
 finder('flowers-roses', 'powdery-mildew', ['BELLIS', 'COLLIS', 'DAGONIS', 'IMPULSE', 'SOLVIT 175 EW', 'ORTIVA']);
-finder('maize', 'fall-armyworm', ['PROBENZOATE', 'CROPFIT', 'UPHOLD SC', 'LAMBDACEL']);
+finder('maize', 'fall-armyworm', ['PROBENZOATE', 'UPHOLD SC', 'LAMBDACEL']);
 const wrongTeldor = pairsFor('flowers-roses', 'powdery-mildew').includes('TELDOR');
 if (wrongTeldor) fail('finder', 'TELDOR wrongly listed for flower powdery mildew (pairing lost)');
 else ok('crop/target pairings are exact (TELDOR is not offered for flower powdery mildew)');

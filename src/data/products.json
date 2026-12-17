@@ -101,45 +101,6 @@
     "updated": "2026-12-07"
   },
   {
-    "id": "uccl-0003",
-    "slug": "alto",
-    "name": "ALTO",
-    "category": "fungicide",
-    "subgroup": null,
-    "brand": null,
-    "manufacturer": null,
-    "registration_no": null,
-    "active_ingredients": [
-      {
-        "name": "Cyproconazole",
-        "concentration": "100 g/L"
-      }
-    ],
-    "formulation": null,
-    "crops": ["coffee"],
-    "targets": ["coffee-leaf-rust"],
-    "summary": "Fungicide for coffee leaf rust in coffee.",
-    "pack_sizes": [],
-    "price_ugx": null,
-    "availability": "unknown",
-    "safety": {
-      "signal_word": null,
-      "ghs_pictograms": [],
-      "who_class": null,
-      "phi_days": null,
-      "rei_hours": null,
-      "restricted_use": false
-    },
-    "documents": {
-      "label": null,
-      "sds": null
-    },
-    "images": [],
-    "featured": false,
-    "source": "uccl.co.ug — 2026-12-07",
-    "updated": "2026-12-07"
-  },
-  {
     "id": "uccl-0004",
     "slug": "amistar",
     "name": "AMISTAR",
@@ -420,45 +381,6 @@
     "updated": "2026-12-07"
   },
   {
-    "id": "uccl-0010",
-    "slug": "chorus",
-    "name": "CHORUS",
-    "category": "fungicide",
-    "subgroup": null,
-    "brand": null,
-    "manufacturer": null,
-    "registration_no": null,
-    "active_ingredients": [
-      {
-        "name": "Cyprodinil",
-        "concentration": "500 g/kg"
-      }
-    ],
-    "formulation": null,
-    "crops": ["roses"],
-    "targets": ["botrytis"],
-    "summary": "Fungicide for Botrytis in roses.",
-    "pack_sizes": [],
-    "price_ugx": null,
-    "availability": "unknown",
-    "safety": {
-      "signal_word": null,
-      "ghs_pictograms": [],
-      "who_class": null,
-      "phi_days": null,
-      "rei_hours": null,
-      "restricted_use": false
-    },
-    "documents": {
-      "label": null,
-      "sds": null
-    },
-    "images": [],
-    "featured": false,
-    "source": "uccl.co.ug — 2026-12-07",
-    "updated": "2026-12-07"
-  },
-  {
     "id": "uccl-0011",
     "slug": "collis",
     "name": "COLLIS",
@@ -498,63 +420,6 @@
     },
     "images": [],
     "featured": false,
-    "source": "uccl.co.ug — 2026-12-07",
-    "updated": "2026-12-07"
-  },
-  {
-    "id": "uccl-0012",
-    "slug": "consento",
-    "name": "CONSENTO",
-    "category": "fungicide",
-    "subgroup": null,
-    "brand": null,
-    "manufacturer": null,
-    "registration_no": null,
-    "active_ingredients": [
-      {
-        "name": "Fenamidone",
-        "concentration": "75 g/L"
-      },
-      {
-        "name": "Propamocarb HCl",
-        "concentration": "375 g/L"
-      }
-    ],
-    "formulation": null,
-    "crops": ["potatoes", "onions", "roses"],
-    "targets": ["late-blight", "downy-mildew", "purple-blotch"],
-    "uses": [
-      {
-        "crops": ["potatoes"],
-        "targets": ["late-blight"]
-      },
-      {
-        "crops": ["onions"],
-        "targets": ["downy-mildew", "purple-blotch"]
-      },
-      {
-        "crops": ["roses"],
-        "targets": ["downy-mildew"]
-      }
-    ],
-    "summary": "Fungicide for late blight in potatoes, downy mildew and purple blotch in onions and downy mildew in roses.",
-    "pack_sizes": [],
-    "price_ugx": null,
-    "availability": "unknown",
-    "safety": {
-      "signal_word": null,
-      "ghs_pictograms": [],
-      "who_class": null,
-      "phi_days": null,
-      "rei_hours": null,
-      "restricted_use": false
-    },
-    "documents": {
-      "label": null,
-      "sds": null
-    },
-    "images": [],
-    "featured": true,
     "source": "uccl.co.ug — 2026-12-07",
     "updated": "2026-12-07"
   },
@@ -634,45 +499,6 @@
       }
     ],
     "summary": "Fungicide for coffee berry disease and coffee leaf rust (tank-mixed with Cobox), downy mildew in roses, and rust and ring spot in carnations.",
-    "pack_sizes": [],
-    "price_ugx": null,
-    "availability": "unknown",
-    "safety": {
-      "signal_word": null,
-      "ghs_pictograms": [],
-      "who_class": null,
-      "phi_days": null,
-      "rei_hours": null,
-      "restricted_use": false
-    },
-    "documents": {
-      "label": null,
-      "sds": null
-    },
-    "images": [],
-    "featured": false,
-    "source": "uccl.co.ug — 2026-12-07",
-    "updated": "2026-12-07"
-  },
-  {
-    "id": "uccl-0015",
-    "slug": "dividend",
-    "name": "DIVIDEND",
-    "category": "fungicide",
-    "subgroup": null,
-    "brand": null,
-    "manufacturer": null,
-    "registration_no": null,
-    "active_ingredients": [
-      {
-        "name": "Difenoconazole",
-        "concentration": "30 g/L"
-      }
-    ],
-    "formulation": null,
-    "crops": ["barley", "wheat"],
-    "targets": ["seed-soil-diseases"],
-    "summary": "Seed-treatment fungicide for seed- and soil-borne diseases in barley and wheat.",
     "pack_sizes": [],
     "price_ugx": null,
     "availability": "unknown",
@@ -2288,53 +2114,6 @@
     "updated": "2026-12-07"
   },
   {
-    "id": "uccl-0049",
-    "slug": "bullet-sc",
-    "name": "Bullet SC",
-    "category": "herbicide",
-    "subgroup": "pre-emergent",
-    "brand": null,
-    "manufacturer": null,
-    "registration_no": null,
-    "active_ingredients": [
-      {
-        "name": "Acetochlor",
-        "concentration": "450 g/L"
-      },
-      {
-        "name": "Terbuthylazine",
-        "concentration": "225 g/L"
-      },
-      {
-        "name": "Safener",
-        "concentration": null
-      }
-    ],
-    "formulation": "Suspension concentrate (SC)",
-    "crops": ["maize"],
-    "targets": ["weeds"],
-    "summary": "Pre-emergence herbicide for weeds in maize.",
-    "pack_sizes": [],
-    "price_ugx": null,
-    "availability": "unknown",
-    "safety": {
-      "signal_word": null,
-      "ghs_pictograms": [],
-      "who_class": null,
-      "phi_days": null,
-      "rei_hours": null,
-      "restricted_use": false
-    },
-    "documents": {
-      "label": null,
-      "sds": null
-    },
-    "images": [],
-    "featured": false,
-    "source": "uccl.co.ug — 2026-12-07",
-    "updated": "2026-12-07"
-  },
-  {
     "id": "uccl-0050",
     "slug": "integrity",
     "name": "Integrity",
@@ -2595,45 +2374,6 @@
     "updated": "2026-12-07"
   },
   {
-    "id": "uccl-0056",
-    "slug": "broadstrike",
-    "name": "Broadstrike",
-    "category": "herbicide",
-    "subgroup": "pre-emergent",
-    "brand": null,
-    "manufacturer": null,
-    "registration_no": null,
-    "active_ingredients": [
-      {
-        "name": "Flumetsulam",
-        "concentration": "800 WDG"
-      }
-    ],
-    "formulation": "Water-dispersible granules (WDG)",
-    "crops": ["soybean"],
-    "targets": ["weeds"],
-    "summary": "Pre-emergence herbicide for weeds in soybean.",
-    "pack_sizes": [],
-    "price_ugx": null,
-    "availability": "unknown",
-    "safety": {
-      "signal_word": null,
-      "ghs_pictograms": [],
-      "who_class": null,
-      "phi_days": null,
-      "rei_hours": null,
-      "restricted_use": false
-    },
-    "documents": {
-      "label": null,
-      "sds": null
-    },
-    "images": [],
-    "featured": false,
-    "source": "uccl.co.ug — 2026-12-07",
-    "updated": "2026-12-07"
-  },
-  {
     "id": "uccl-0057",
     "slug": "sure-shot",
     "name": "Sure Shot",
@@ -2700,49 +2440,6 @@
     "crops": ["maize", "soybean", "tobacco"],
     "targets": ["weeds"],
     "summary": "Pre-emergence herbicide for weeds in maize, soybean and tobacco.",
-    "pack_sizes": [],
-    "price_ugx": null,
-    "availability": "unknown",
-    "safety": {
-      "signal_word": null,
-      "ghs_pictograms": [],
-      "who_class": null,
-      "phi_days": null,
-      "rei_hours": null,
-      "restricted_use": false
-    },
-    "documents": {
-      "label": null,
-      "sds": null
-    },
-    "images": [],
-    "featured": false,
-    "source": "uccl.co.ug — 2026-12-07",
-    "updated": "2026-12-07"
-  },
-  {
-    "id": "uccl-0059",
-    "slug": "cropzine",
-    "name": "Cropzine",
-    "category": "herbicide",
-    "subgroup": "pre-emergent",
-    "brand": null,
-    "manufacturer": null,
-    "registration_no": null,
-    "active_ingredients": [
-      {
-        "name": "Atrazine",
-        "concentration": null
-      },
-      {
-        "name": "Cyanazine",
-        "concentration": null
-      }
-    ],
-    "formulation": null,
-    "crops": ["maize"],
-    "targets": ["weeds"],
-    "summary": "Pre-emergence herbicide for weeds in maize.",
     "pack_sizes": [],
     "price_ugx": null,
     "availability": "unknown",
@@ -2855,45 +2552,6 @@
     "updated": "2026-12-07"
   },
   {
-    "id": "uccl-0062",
-    "slug": "atracel",
-    "name": "Atracel",
-    "category": "herbicide",
-    "subgroup": "post-emergent",
-    "brand": null,
-    "manufacturer": null,
-    "registration_no": null,
-    "active_ingredients": [
-      {
-        "name": "Atrazine",
-        "concentration": null
-      }
-    ],
-    "formulation": null,
-    "crops": ["maize"],
-    "targets": ["weeds"],
-    "summary": "Post-emergence herbicide for weeds in maize.",
-    "pack_sizes": [],
-    "price_ugx": null,
-    "availability": "unknown",
-    "safety": {
-      "signal_word": null,
-      "ghs_pictograms": [],
-      "who_class": null,
-      "phi_days": null,
-      "rei_hours": null,
-      "restricted_use": false
-    },
-    "documents": {
-      "label": null,
-      "sds": null
-    },
-    "images": [],
-    "featured": false,
-    "source": "uccl.co.ug — 2026-12-07",
-    "updated": "2026-12-07"
-  },
-  {
     "id": "uccl-0063",
     "slug": "nic-it",
     "name": "Nic IT",
@@ -2912,45 +2570,6 @@
     "crops": ["maize"],
     "targets": ["weeds"],
     "summary": "Post-emergence herbicide for weeds in maize.",
-    "pack_sizes": [],
-    "price_ugx": null,
-    "availability": "unknown",
-    "safety": {
-      "signal_word": null,
-      "ghs_pictograms": [],
-      "who_class": null,
-      "phi_days": null,
-      "rei_hours": null,
-      "restricted_use": false
-    },
-    "documents": {
-      "label": null,
-      "sds": null
-    },
-    "images": [],
-    "featured": false,
-    "source": "uccl.co.ug — 2026-12-07",
-    "updated": "2026-12-07"
-  },
-  {
-    "id": "uccl-0064",
-    "slug": "el-mcpa",
-    "name": "El MCPA",
-    "category": "herbicide",
-    "subgroup": "post-emergent",
-    "brand": null,
-    "manufacturer": null,
-    "registration_no": null,
-    "active_ingredients": [
-      {
-        "name": "MCPA",
-        "concentration": "40% SL"
-      }
-    ],
-    "formulation": "Soluble liquid (SL)",
-    "crops": ["wheat", "barley"],
-    "targets": ["weeds"],
-    "summary": "Post-emergence herbicide for weeds in wheat and barley.",
     "pack_sizes": [],
     "price_ugx": null,
     "availability": "unknown",
@@ -3104,45 +2723,6 @@
     "active_ingredients": [
       {
         "name": "Sulfentrazone",
-        "concentration": null
-      }
-    ],
-    "formulation": null,
-    "crops": ["tobacco", "sugarcane"],
-    "targets": ["weeds"],
-    "summary": "Post-emergence herbicide for weeds in tobacco and sugarcane.",
-    "pack_sizes": [],
-    "price_ugx": null,
-    "availability": "unknown",
-    "safety": {
-      "signal_word": null,
-      "ghs_pictograms": [],
-      "who_class": null,
-      "phi_days": null,
-      "rei_hours": null,
-      "restricted_use": false
-    },
-    "documents": {
-      "label": null,
-      "sds": null
-    },
-    "images": [],
-    "featured": false,
-    "source": "uccl.co.ug — 2026-12-07",
-    "updated": "2026-12-07"
-  },
-  {
-    "id": "uccl-0069",
-    "slug": "command",
-    "name": "Command",
-    "category": "herbicide",
-    "subgroup": "post-emergent",
-    "brand": null,
-    "manufacturer": null,
-    "registration_no": null,
-    "active_ingredients": [
-      {
-        "name": "Clomazone",
         "concentration": null
       }
     ],
@@ -3562,56 +3142,6 @@
     "updated": "2026-12-07"
   },
   {
-    "id": "uccl-0079",
-    "slug": "cypercel",
-    "name": "CYPERCEL",
-    "category": "insecticide",
-    "subgroup": null,
-    "brand": null,
-    "manufacturer": null,
-    "registration_no": null,
-    "active_ingredients": [
-      {
-        "name": "Cypermethrin",
-        "concentration": "20% EC"
-      }
-    ],
-    "formulation": "Emulsifiable concentrate (EC)",
-    "crops": ["cotton"],
-    "targets": ["bollworm", "thrips", "cutworm", "armyworm"],
-    "uses": [
-      {
-        "crops": ["cotton"],
-        "targets": ["bollworm"]
-      },
-      {
-        "crops": [],
-        "targets": ["thrips", "cutworm", "armyworm"]
-      }
-    ],
-    "summary": "Insecticide for thrips, cutworm, bollworm and armyworm.",
-    "pack_sizes": [],
-    "price_ugx": null,
-    "availability": "unknown",
-    "safety": {
-      "signal_word": null,
-      "ghs_pictograms": [],
-      "who_class": null,
-      "phi_days": null,
-      "rei_hours": null,
-      "restricted_use": false
-    },
-    "documents": {
-      "label": null,
-      "sds": null
-    },
-    "images": [],
-    "featured": false,
-    "review": ["crops"],
-    "source": "uccl.co.ug — 2026-12-07",
-    "updated": "2026-12-07"
-  },
-  {
     "id": "uccl-0080",
     "slug": "hitcel",
     "name": "HITCEL",
@@ -3924,68 +3454,6 @@
       }
     ],
     "formulation": "Water-dispersible granules (WDG)",
-    "crops": ["maize", "tomatoes", "cabbage"],
-    "targets": ["fall-armyworm", "tuta-absoluta", "diamondback-moth", "bollworm"],
-    "uses": [
-      {
-        "crops": ["maize"],
-        "targets": ["fall-armyworm"]
-      },
-      {
-        "crops": ["tomatoes"],
-        "targets": ["tuta-absoluta"]
-      },
-      {
-        "crops": ["cabbage"],
-        "targets": ["diamondback-moth"]
-      },
-      {
-        "crops": [],
-        "targets": ["bollworm"]
-      }
-    ],
-    "summary": "Insecticide for fall armyworm, American bollworm, Tuta absoluta and diamondback moth.",
-    "pack_sizes": [],
-    "price_ugx": null,
-    "availability": "unknown",
-    "safety": {
-      "signal_word": null,
-      "ghs_pictograms": [],
-      "who_class": null,
-      "phi_days": null,
-      "rei_hours": null,
-      "restricted_use": false
-    },
-    "documents": {
-      "label": null,
-      "sds": null
-    },
-    "images": [],
-    "featured": false,
-    "review": ["crops"],
-    "source": "uccl.co.ug — 2026-12-07",
-    "updated": "2026-12-07"
-  },
-  {
-    "id": "uccl-0087",
-    "slug": "cropfit",
-    "name": "CROPFIT",
-    "category": "insecticide",
-    "subgroup": null,
-    "brand": null,
-    "manufacturer": null,
-    "registration_no": null,
-    "active_ingredients": [
-      {
-        "name": "Emamectin benzoate",
-        "concentration": null
-      },
-      {
-        "name": "Lufenuron",
-        "concentration": null
-      }
-    ],
-    "formulation": null,
     "crops": ["maize", "tomatoes", "cabbage"],
     "targets": ["fall-armyworm", "tuta-absoluta", "diamondback-moth", "bollworm"],
     "uses": [
@@ -4366,49 +3834,6 @@
     "updated": "2026-12-07"
   },
   {
-    "id": "uccl-0095",
-    "slug": "delfan-plus",
-    "name": "Delfan Plus",
-    "category": "fertilizer",
-    "subgroup": "foliar",
-    "brand": null,
-    "manufacturer": null,
-    "registration_no": null,
-    "active_ingredients": [
-      {
-        "name": "Nitrogen (N)",
-        "concentration": "4.1%"
-      },
-      {
-        "name": "Amino acids",
-        "concentration": "28 amino acids"
-      }
-    ],
-    "formulation": null,
-    "crops": ["all-crops"],
-    "targets": ["nutrition"],
-    "summary": "Amino-acid foliar fertiliser for all crops. Helps crops recover from herbicide and other stress.",
-    "pack_sizes": [],
-    "price_ugx": null,
-    "availability": "unknown",
-    "safety": {
-      "signal_word": null,
-      "ghs_pictograms": [],
-      "who_class": null,
-      "phi_days": null,
-      "rei_hours": null,
-      "restricted_use": false
-    },
-    "documents": {
-      "label": null,
-      "sds": null
-    },
-    "images": [],
-    "featured": false,
-    "source": "uccl.co.ug — 2026-12-07",
-    "updated": "2026-12-07"
-  },
-  {
     "id": "uccl-0096",
     "slug": "megafol",
     "name": "Megafol",
@@ -4705,45 +4130,6 @@
     "crops": ["wheat", "soybean"],
     "targets": ["seed-soil-diseases"],
     "summary": "Seed treatment for wheat and soybean.",
-    "pack_sizes": [],
-    "price_ugx": null,
-    "availability": "unknown",
-    "safety": {
-      "signal_word": null,
-      "ghs_pictograms": [],
-      "who_class": null,
-      "phi_days": null,
-      "rei_hours": null,
-      "restricted_use": false
-    },
-    "documents": {
-      "label": null,
-      "sds": null
-    },
-    "images": [],
-    "featured": false,
-    "source": "uccl.co.ug — 2026-12-07",
-    "updated": "2026-12-07"
-  },
-  {
-    "id": "uccl-0103",
-    "slug": "cecece",
-    "name": "CECECE",
-    "category": "biological",
-    "subgroup": "growth-regulator",
-    "brand": null,
-    "manufacturer": null,
-    "registration_no": null,
-    "active_ingredients": [
-      {
-        "name": "Chlormequat",
-        "concentration": null
-      }
-    ],
-    "formulation": null,
-    "crops": ["wheat"],
-    "targets": ["lodging"],
-    "summary": "Plant growth regulator for wheat.",
     "pack_sizes": [],
     "price_ugx": null,
     "availability": "unknown",

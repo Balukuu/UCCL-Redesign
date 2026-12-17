@@ -116,11 +116,6 @@
           "id": "seed-treatment",
           "label": "Seed treatment",
           "type": "Seed treatment"
-        },
-        {
-          "id": "growth-regulator",
-          "label": "Growth regulators",
-          "type": "Plant growth regulator"
         }
       ],
       "range_note": ["Post-harvest treatment chemicals", "Molluscicides"]
@@ -663,12 +658,6 @@
       "label": "Crop nutrition",
       "type": "nutrition",
       "phrase": "crop nutrition"
-    },
-    {
-      "slug": "lodging",
-      "label": "Lodging control",
-      "type": "nutrition",
-      "phrase": "lodging control"
     },
     {
       "slug": "seed-soil-diseases",

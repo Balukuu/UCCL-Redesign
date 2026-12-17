@@ -72,7 +72,7 @@
     "facebook": "https://www.facebook.com/ucclsk",
     "x": "https://x.com/UgandaCropCareL"
   },
-  "partners": ["Bayer", "BASF", "Syngenta", "Chemtura", "Sumitomo", "DuPont", "Arysta", "Cheminova"],
+  "partners": ["Bayer", "BASF", "Syngenta", "Chemtura", "Sumitomo", "Corteva", "Arysta", "Cheminova"],
   "sectors": ["Sugar", "Tea", "Coffee", "Tobacco", "Cotton", "Horticulture", "Floriculture"],
   "config": {
     "FORM_ENDPOINT": "",

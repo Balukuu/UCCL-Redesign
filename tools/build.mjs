@@ -224,7 +224,7 @@ const html = {
       Syngenta: { src: '/assets/img/partners/syngenta.svg', w: 136, h: 45, alt: 'Syngenta' },
       Chemtura: { src: '/assets/img/partners/chemtura.svg', w: 120, h: 55, alt: 'Chemtura' },
       Sumitomo: { src: '/assets/img/partners/sumitomo.svg', w: 156, h: 28, alt: 'Sumitomo Chemical' },
-      DuPont: { src: '/assets/img/partners/dupont.svg', w: 112, h: 34, alt: 'DuPont' },
+      Corteva: { src: '/assets/img/partners/corteva.svg', w: 136, h: 28, alt: 'Corteva Agriscience' },
       Arysta: { src: '/assets/img/partners/arysta.webp', w: 130, h: 50, alt: 'Arysta LifeScience' },
       Cheminova: { src: '/assets/img/partners/cheminova.svg', w: 148, h: 20, alt: 'Cheminova' },
     };

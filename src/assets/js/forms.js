@@ -213,7 +213,7 @@ function wire(form) {
   const t0 = Date.now();
   const status = $('[data-form-status]', form);
 
-  // Pre-fill from the URL, e.g. /products/alto/?enquiry=sds
+  // Pre-fill from the URL, e.g. /products/blyton/?enquiry=sds
   const topic = new URLSearchParams(location.search).get('enquiry');
   if (topic) pickTopic(form, topic);
   for (const a of $$('[data-enquiry]'))
